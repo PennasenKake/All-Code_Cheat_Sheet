@@ -70,15 +70,16 @@
     "display": "MFK-kaavat",
     "badge": "fx",
     "color": "#38bdf8",
-    "count": 3,
+    "count": 12,
     "href": "#/MFK%20kaavat/_index",
     "first_href": "#/MFK%20kaavat/Fysiikka/kaavat.md",
     "example": "MFK%20kaavat/Fysiikka/kaavat.md",
     "example_title": "Fysiikka",
     "preview": [
       "Fysiikka",
-      "Kemia",
-      "Matematiikka"
+      "Lämpöoppi",
+      "Vektorit ja liike",
+      "Voimat, työ ja energia"
     ],
     "group": "Kielet"
   },

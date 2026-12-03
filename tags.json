@@ -2150,6 +2150,64 @@
     ]
   },
   {
+    "tag": "mfk-kaavat",
+    "count": 12,
+    "anchor": "#/tags?id=mfk-kaavat",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Derivaatta ja integraali",
+        "href": "#/MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md"
+      },
+      {
+        "title": "Differentiaaliyhtälöt",
+        "href": "#/MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md"
+      },
+      {
+        "title": "Eksponentti- ja logaritmifunktiot",
+        "href": "#/MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md"
+      },
+      {
+        "title": "Fysiikka",
+        "href": "#/MFK%20kaavat/Fysiikka/kaavat.md"
+      },
+      {
+        "title": "Kemia",
+        "href": "#/MFK%20kaavat/Kemia/kaavat.md"
+      },
+      {
+        "title": "Lämpöoppi",
+        "href": "#/MFK%20kaavat/Fysiikka/lampo-oppi.md"
+      },
+      {
+        "title": "Matematiikka",
+        "href": "#/MFK%20kaavat/Matematiikka/kaavat.md"
+      },
+      {
+        "title": "Satunnaismuuttujat ja jakaumat",
+        "href": "#/MFK%20kaavat/Matematiikka/jakaumat.md"
+      },
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      },
+      {
+        "title": "Todennäköisyys ja kombinatoriikka",
+        "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
+      },
+      {
+        "title": "Vektorit ja liike",
+        "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
+      },
+      {
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
     "tag": "html-css",
     "count": 10,
     "anchor": "#/tags?id=html-css",
@@ -2418,6 +2476,44 @@
     ]
   },
   {
+    "tag": "matematiikka",
+    "count": 7,
+    "anchor": "#/tags?id=matematiikka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Derivaatta ja integraali",
+        "href": "#/MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md"
+      },
+      {
+        "title": "Differentiaaliyhtälöt",
+        "href": "#/MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md"
+      },
+      {
+        "title": "Eksponentti- ja logaritmifunktiot",
+        "href": "#/MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md"
+      },
+      {
+        "title": "Matematiikka",
+        "href": "#/MFK%20kaavat/Matematiikka/kaavat.md"
+      },
+      {
+        "title": "Satunnaismuuttujat ja jakaumat",
+        "href": "#/MFK%20kaavat/Matematiikka/jakaumat.md"
+      },
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      },
+      {
+        "title": "Todennäköisyys ja kombinatoriikka",
+        "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
+      }
+    ]
+  },
+  {
     "tag": "socket",
     "count": 7,
     "anchor": "#/tags?id=socket",
@@ -2524,6 +2620,32 @@
     ]
   },
   {
+    "tag": "fysiikka",
+    "count": 4,
+    "anchor": "#/tags?id=fysiikka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Fysiikka",
+        "href": "#/MFK%20kaavat/Fysiikka/kaavat.md"
+      },
+      {
+        "title": "Lämpöoppi",
+        "href": "#/MFK%20kaavat/Fysiikka/lampo-oppi.md"
+      },
+      {
+        "title": "Vektorit ja liike",
+        "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
+      },
+      {
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
     "tag": "ajastin",
     "count": 3,
     "anchor": "#/tags?id=ajastin",
@@ -2564,28 +2686,6 @@
       {
         "title": "Gantt-kaavio-ohjeet",
         "href": "#/Excelit/gantt_chart_instructions.md"
-      }
-    ]
-  },
-  {
-    "tag": "mfk-kaavat",
-    "count": 3,
-    "anchor": "#/tags?id=mfk-kaavat",
-    "cats": [
-      "MFK kaavat"
-    ],
-    "pages": [
-      {
-        "title": "Fysiikka",
-        "href": "#/MFK%20kaavat/Fysiikka/kaavat.md"
-      },
-      {
-        "title": "Kemia",
-        "href": "#/MFK%20kaavat/Kemia/kaavat.md"
-      },
-      {
-        "title": "Matematiikka",
-        "href": "#/MFK%20kaavat/Matematiikka/kaavat.md"
       }
     ]
   },
@@ -2662,6 +2762,24 @@
     ]
   },
   {
+    "tag": "sympy",
+    "count": 2,
+    "anchor": "#/tags?id=sympy",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Derivaatta ja integraali",
+        "href": "#/MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md"
+      },
+      {
+        "title": "Differentiaaliyhtälöt",
+        "href": "#/MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md"
+      }
+    ]
+  },
+  {
     "tag": "tietoturva-verkot",
     "count": 2,
     "anchor": "#/tags?id=tietoturva-verkot",
@@ -2676,6 +2794,24 @@
       {
         "title": "Subnet mask -selitys (CCNA-muistiinpanot)",
         "href": "#/Vinkit/Tietoturva-Verkot/subnet-mask-selitys.md"
+      }
+    ]
+  },
+  {
+    "tag": "todennakoisyys",
+    "count": 2,
+    "anchor": "#/tags?id=todennakoisyys",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Satunnaismuuttujat ja jakaumat",
+        "href": "#/MFK%20kaavat/Matematiikka/jakaumat.md"
+      },
+      {
+        "title": "Todennäköisyys ja kombinatoriikka",
+        "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
       }
     ]
   },
@@ -2758,6 +2894,48 @@
     ]
   },
   {
+    "tag": "derivaatta",
+    "count": 1,
+    "anchor": "#/tags?id=derivaatta",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Derivaatta ja integraali",
+        "href": "#/MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md"
+      }
+    ]
+  },
+  {
+    "tag": "desibeli",
+    "count": 1,
+    "anchor": "#/tags?id=desibeli",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Eksponentti- ja logaritmifunktiot",
+        "href": "#/MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md"
+      }
+    ]
+  },
+  {
+    "tag": "differentiaaliyhtalot",
+    "count": 1,
+    "anchor": "#/tags?id=differentiaaliyhtalot",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Differentiaaliyhtälöt",
+        "href": "#/MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md"
+      }
+    ]
+  },
+  {
     "tag": "docker",
     "count": 1,
     "anchor": "#/tags?id=docker",
@@ -2772,16 +2950,44 @@
     ]
   },
   {
-    "tag": "fysiikka",
+    "tag": "dynamiikka",
     "count": 1,
-    "anchor": "#/tags?id=fysiikka",
+    "anchor": "#/tags?id=dynamiikka",
     "cats": [
       "MFK kaavat"
     ],
     "pages": [
       {
-        "title": "Fysiikka",
-        "href": "#/MFK%20kaavat/Fysiikka/kaavat.md"
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
+    "tag": "eksponentti",
+    "count": 1,
+    "anchor": "#/tags?id=eksponentti",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Eksponentti- ja logaritmifunktiot",
+        "href": "#/MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md"
+      }
+    ]
+  },
+  {
+    "tag": "energia",
+    "count": 1,
+    "anchor": "#/tags?id=energia",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
       }
     ]
   },
@@ -2796,6 +3002,34 @@
       {
         "title": "Gantt-kaavio-ohjeet",
         "href": "#/Excelit/gantt_chart_instructions.md"
+      }
+    ]
+  },
+  {
+    "tag": "heittoliike",
+    "count": 1,
+    "anchor": "#/tags?id=heittoliike",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Vektorit ja liike",
+        "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
+      }
+    ]
+  },
+  {
+    "tag": "ideaalikaasu",
+    "count": 1,
+    "anchor": "#/tags?id=ideaalikaasu",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Lämpöoppi",
+        "href": "#/MFK%20kaavat/Fysiikka/lampo-oppi.md"
       }
     ]
   },
@@ -2828,6 +3062,20 @@
     ]
   },
   {
+    "tag": "integraali",
+    "count": 1,
+    "anchor": "#/tags?id=integraali",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Derivaatta ja integraali",
+        "href": "#/MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md"
+      }
+    ]
+  },
+  {
     "tag": "io",
     "count": 1,
     "anchor": "#/tags?id=io",
@@ -2838,6 +3086,20 @@
       {
         "title": "socket_io",
         "href": "#/JavaScript/Socket/socket_io.md"
+      }
+    ]
+  },
+  {
+    "tag": "jakaumat",
+    "count": 1,
+    "anchor": "#/tags?id=jakaumat",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Satunnaismuuttujat ja jakaumat",
+        "href": "#/MFK%20kaavat/Matematiikka/jakaumat.md"
       }
     ]
   },
@@ -2870,6 +3132,20 @@
     ]
   },
   {
+    "tag": "joukko-oppi",
+    "count": 1,
+    "anchor": "#/tags?id=joukko-oppi",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Todennäköisyys ja kombinatoriikka",
+        "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
+      }
+    ]
+  },
+  {
     "tag": "kemia",
     "count": 1,
     "anchor": "#/tags?id=kemia",
@@ -2880,6 +3156,48 @@
       {
         "title": "Kemia",
         "href": "#/MFK%20kaavat/Kemia/kaavat.md"
+      }
+    ]
+  },
+  {
+    "tag": "kinematiikka",
+    "count": 1,
+    "anchor": "#/tags?id=kinematiikka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Vektorit ja liike",
+        "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
+      }
+    ]
+  },
+  {
+    "tag": "kitka",
+    "count": 1,
+    "anchor": "#/tags?id=kitka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
+    "tag": "kombinatoriikka",
+    "count": 1,
+    "anchor": "#/tags?id=kombinatoriikka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Todennäköisyys ja kombinatoriikka",
+        "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
       }
     ]
   },
@@ -2898,6 +3216,20 @@
     ]
   },
   {
+    "tag": "lampo",
+    "count": 1,
+    "anchor": "#/tags?id=lampo",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Lämpöoppi",
+        "href": "#/MFK%20kaavat/Fysiikka/lampo-oppi.md"
+      }
+    ]
+  },
+  {
     "tag": "layouts",
     "count": 1,
     "anchor": "#/tags?id=layouts",
@@ -2912,16 +3244,16 @@
     ]
   },
   {
-    "tag": "matematiikka",
+    "tag": "logaritmi",
     "count": 1,
-    "anchor": "#/tags?id=matematiikka",
+    "anchor": "#/tags?id=logaritmi",
     "cats": [
       "MFK kaavat"
     ],
     "pages": [
       {
-        "title": "Matematiikka",
-        "href": "#/MFK%20kaavat/Matematiikka/kaavat.md"
+        "title": "Eksponentti- ja logaritmifunktiot",
+        "href": "#/MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md"
       }
     ]
   },
@@ -2936,6 +3268,76 @@
       {
         "title": "HTML-multimediatagit",
         "href": "#/Html/Esimerkit/multimedia.md"
+      }
+    ]
+  },
+  {
+    "tag": "newton",
+    "count": 1,
+    "anchor": "#/tags?id=newton",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Voimat, työ ja energia",
+        "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
+    "tag": "numpy",
+    "count": 1,
+    "anchor": "#/tags?id=numpy",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "pandas",
+    "count": 1,
+    "anchor": "#/tags?id=pandas",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "regressio",
+    "count": 1,
+    "anchor": "#/tags?id=regressio",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "scipy",
+    "count": 1,
+    "anchor": "#/tags?id=scipy",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Satunnaismuuttujat ja jakaumat",
+        "href": "#/MFK%20kaavat/Matematiikka/jakaumat.md"
       }
     ]
   },
@@ -2964,6 +3366,48 @@
       {
         "title": "table.html",
         "href": "#/Html/Layoutit/table/table.html.md"
+      }
+    ]
+  },
+  {
+    "tag": "termodynamiikka",
+    "count": 1,
+    "anchor": "#/tags?id=termodynamiikka",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Lämpöoppi",
+        "href": "#/MFK%20kaavat/Fysiikka/lampo-oppi.md"
+      }
+    ]
+  },
+  {
+    "tag": "tilastot",
+    "count": 1,
+    "anchor": "#/tags?id=tilastot",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Tilastomatematiikka ja regressio",
+        "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "vektorit",
+    "count": 1,
+    "anchor": "#/tags?id=vektorit",
+    "cats": [
+      "MFK kaavat"
+    ],
+    "pages": [
+      {
+        "title": "Vektorit ja liike",
+        "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
       }
     ]
   }

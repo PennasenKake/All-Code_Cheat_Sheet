@@ -4,6 +4,8 @@
 
 Tämä osio sisältää keskeiset kaavat geometriasta, algebrasta, trigonometriasta ja analyysistä, joita tarvitaan esimerkiksi rakenteiden mitoituksessa, optimoinnissa ja tilastollisessa analyysissä.
 
+**Tarkemmat aihesivut:** [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md) · [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md) · [Eksponentti ja logaritmi](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md) · [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md) · [Jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md) · [Tilastomatematiikka](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
 ## Kaksiulotteiset muodot (2D)
 
 **Neliö** — sivun pituus s

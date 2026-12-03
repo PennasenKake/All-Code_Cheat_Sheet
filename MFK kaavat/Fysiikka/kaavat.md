@@ -4,6 +4,8 @@
 
 Fysiikan lait ohjaavat insinöörityön periaatteita, oli kyse sitten rakenteiden kestävyydestä, sähköjärjestelmien suunnittelusta tai prosessien optimoinnista. Tämä osio kattaa mekaniikan, sähkötekniikan, lämpöfysiikan, aalto-opin, optiikan, fluidimekaniikan ja modernin fysiikan kaavoja, jotka ovat välttämättömiä monilla insinöörialoilla.
 
+**Tarkemmat aihesivut:** [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md) · [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md) · [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
+
 ## Mekaniikka
 
 **Newtonin II laki** — `F = m * a`
