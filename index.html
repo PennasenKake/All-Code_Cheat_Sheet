@@ -1146,6 +1146,25 @@
     .sidebar-toggle .sidebar-toggle-button:hover span {
       background-color: var(--accent);
     }
+    /* Taulukot: vue.css antaa parillisille riveille vaalean taustan
+       (#f8f8f8) ja vaaleat reunat, jolloin tummassa teemassa joka toinen
+       rivi näkyi valkoisena ja sen teksti katosi. */
+    .markdown-section table {
+      border-collapse: collapse;
+    }
+    .markdown-section tr {
+      border-top: 1px solid var(--border);
+    }
+    .markdown-section td,
+    .markdown-section th {
+      border: 1px solid var(--border);
+    }
+    .markdown-section th {
+      background: var(--bg-elevated);
+    }
+    .markdown-section tr:nth-child(2n) {
+      background-color: var(--bg-soft);
+    }
     /* noscript-varasisältö (näkyy vain ilman JavaScriptiä) */
     .noscript-fallback {
       max-width: 720px;

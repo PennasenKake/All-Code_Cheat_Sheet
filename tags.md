@@ -92,6 +92,14 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [text-emphasis.css](Html/CSS/esimerkkej%C3%A4/esim1/text-emphasis.css.md)
 - [text-style.css](Html/CSS/esimerkkej%C3%A4/esim1/text-style.css.md)
 
+## derivaatta
+
+- [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
+
+## desibeli
+
+- [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
+
 ## devops
 
 - [25 VS Code -laajennusta jokaiselle kehittäjälle](Vinkit/DevOps/25-vs-code-laajennusta-jokaiselle-kehittajalle.md)
@@ -107,9 +115,25 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [VS Code -laajennukset kehittäjille](Vinkit/DevOps/vs-code-laajennukset-kehittajille.md)
 - [cat ja nano — Linux-komentojen cheat sheet](Vinkit/DevOps/cat-ja-nano-linux-komentojen-cheat-sheet.md)
 
+## differentiaaliyhtalot
+
+- [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
+
 ## docker
 
 - [docker](Docker_/docker.md)
+
+## dynamiikka
+
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
+
+## eksponentti
+
+- [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
+
+## energia
+
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
 
 ## esim1
 
@@ -201,10 +225,17 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## fysiikka
 
 - [Fysiikka](MFK%20kaavat/Fysiikka/kaavat.md)
+- [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
+- [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
 
 ## gantt
 
 - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
+
+## heittoliike
+
+- [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
 
 ## html
 
@@ -267,6 +298,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Web-suorituskyvyn optimointi (Core Web Vitals)](Vinkit/Html-CSS/web-suorituskyvyn-optimointi.md)
 - [Yleisimmät verkkosivujen layout-rakenteet](Vinkit/Html-CSS/yleisimmat-verkkosivujen-layout-rakenteet.md)
 
+## ideaalikaasu
+
+- [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
+
 ## ideat
 
 - [IDEAT](IDEAT.md)
@@ -275,9 +310,17 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
 
+## integraali
+
+- [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
+
 ## io
 
 - [socket_io](JavaScript/Socket/socket_io.md)
+
+## jakaumat
+
+- [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
 
 ## jarjestelmasuunnittelu
 
@@ -388,13 +431,33 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [join](SQL/join.md)
 
+## joukko-oppi
+
+- [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
+
 ## kemia
 
 - [Kemia](MFK%20kaavat/Kemia/kaavat.md)
 
+## kinematiikka
+
+- [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
+
+## kitka
+
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
+
+## kombinatoriikka
+
+- [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
+
 ## komennot
 
 - [komennot](SQL/komennot.md)
+
+## lampo
+
+- [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
 
 ## layoutit
 
@@ -405,6 +468,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [layouts](Html/Layoutit/layouts.md)
 
+## logaritmi
+
+- [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
+
 ## loginform
 
 - [loginForm.html](Html/projektit/loginform/loginForm.html.md)
@@ -412,17 +479,44 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 ## matematiikka
 
+- [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
+- [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
+- [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
 - [Matematiikka](MFK%20kaavat/Matematiikka/kaavat.md)
+- [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+- [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
 
 ## mfk-kaavat
 
+- [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
+- [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
+- [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
 - [Fysiikka](MFK%20kaavat/Fysiikka/kaavat.md)
 - [Kemia](MFK%20kaavat/Kemia/kaavat.md)
+- [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
 - [Matematiikka](MFK%20kaavat/Matematiikka/kaavat.md)
+- [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+- [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
+- [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
 
 ## multimedia
 
 - [HTML-multimediatagit](Html/Esimerkit/multimedia.md)
+
+## newton
+
+- [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
+
+## numpy
+
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
+## pandas
+
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
 
 ## projekti-ideat
 
@@ -543,6 +637,14 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [TapahtumankuuntelijaEsimerkki.js](JavaScript/framework/React/TapahtumankuuntelijaEsimerkki.js.md)
 - [TilaEsimerkki.js](JavaScript/framework/React/TilaEsimerkki.js.md)
 
+## regressio
+
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
+## scipy
+
+- [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
+
 ## shortcuts
 
 - [Excel-pikanäppäimet insinööreille](Excelit/excel_shortcuts.md)
@@ -562,14 +664,32 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [join](SQL/join.md)
 - [komennot](SQL/komennot.md)
 
+## sympy
+
+- [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
+- [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
+
 ## table
 
 - [table.html](Html/Layoutit/table/table.html.md)
+
+## termodynamiikka
+
+- [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
 
 ## tietoturva-verkot
 
 - [15 verkkotekniikan peruskäsitettä](Vinkit/Tietoturva-Verkot/15-verkkotekniikan-peruskasitetta.md)
 - [Subnet mask -selitys (CCNA-muistiinpanot)](Vinkit/Tietoturva-Verkot/subnet-mask-selitys.md)
+
+## tilastot
+
+- [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
+## todennakoisyys
+
+- [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
+- [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
 
 ## ura
 
@@ -589,6 +709,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [password.js](JavaScript/valmiit/password.js.md)
 - [uploadFunc.js](JavaScript/valmiit/uploadFunc.js.md)
+
+## vektorit
+
+- [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
 
 ## vinkit
 
