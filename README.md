@@ -493,7 +493,16 @@ Laaja koodi-cheat sheet -kirjasto usealle eri kielelle ja työkalulle, selityksi
 - `scripts/generate_code_pages.py` — Luo koodi-/esimerkkitiedostoille (.py, .js, .html, .css…) syntaksiväritetyt katselusivut.
 - `scripts/generate_categories.py` — Rakentaa etusivun kategoriakorttien datan (`categories.json`).
 - `scripts/generate_category_pages.py` — Luo jokaiseen kategoriakansioon yleiskatsaussivun (`_index.md`).
+- `scripts/web/docsify-search.js` — Docsifyn hakuplugin muokattuna (ääkköset säilyvät hakutuloksissa).
 - `scripts/display_names.py` — Kansioiden siistityt näyttönimet sivustolla (kansiot ja URL:t pysyvät ennallaan).
+
+## Lisenssi
+
+- **Koodiesimerkit** (koodilohkot, `.py`, `.js`, `.html`, `.css` ym. tiedostot) ja sivuston lähdekoodi: [MIT](LICENSE)
+- **Omat tekstit ja muistiinpanot** (mm. MFK kaavat, Verkot, Palvelimet, Tietoturva): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi) – saa käyttää ja muokata, kun mainitsee lähteen
+- **Vinkit-kansio** sisältää tiivistelmiä ulkoisista lähteistä (merkitty jokaisen sivun alkuun). Niihin ei myönnetä lisenssiä; alkuperäiset oikeudet kuuluvat tekijöilleen.
+
+Tekijä: **Eero Korhonen** – [GitHub](https://github.com/PennasenKake)
 
 ## Selattava sivusto
 

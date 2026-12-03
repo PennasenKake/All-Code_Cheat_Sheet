@@ -18,7 +18,7 @@ E_k = kineettinen energia (J), m = massa (kg), v = nopeus (m/s)
 E_p = potentiaalinen energia (J), m = massa (kg), g = painovoiman kiihtyvyys (9.81 m/s²), h = korkeus (m)
 
 **Momentti** — `M = F * d`
-M = momentti (Nm), F = voima (N), d = etäisyys (m)
+M = momentti (Nm), F = voima (N), d = varsi eli voiman vaikutussuoran kohtisuora etäisyys pyörimisakselista (m)
 
 **Hooken laki** — `F = -k * x`
 F = voima (N), k = jousivakio (N/m), x = venymä (m)
@@ -32,9 +32,9 @@ W = työ (J), F = voima (N), d = matka (m), θ = voiman ja liikkeen välinen kul
 **Impulssi** — `I = F * Δt`
 I = impulssi (Ns), F = voima (N), Δt = aika (s)
 
-**Keskipakovoima** — `F_c = m * v²/r`
-F_c = keskipakovoima (N), m = massa (kg), v = nopeus (m/s), r = säde (m)
-*Keskipakovoima on tärkeä esimerkiksi pyörivien koneiden (kuten moottoreiden tai turbiinien) suunnittelussa.*
+**Keskeisvoima (keskihakuvoima)** — `F_c = m * v²/r`
+F_c = ympyräliikkeen ylläpitämiseen tarvittava, ympyrän keskipistettä kohti osoittava voima (N), m = massa (kg), v = ratanopeus (m/s), r = ympyräradan säde (m)
+*Pyörivän kappaleen mukana kulkeva havaitsija kokee saman suuruisen, ulospäin osoittavan näennäisvoiman: keskipakovoiman. Tärkeä esimerkiksi pyörivien koneiden (kuten moottoreiden tai turbiinien) suunnittelussa.*
 
 **Kitkavoima** — `F_k = μ * N`
 F_k = kitkavoima (N), μ = kitkakerroin, N = normaalivoima (N)
@@ -52,8 +52,10 @@ P = teho (W), U = jännite (V), I = virta (A)
 Q = varaus (C), C = kapasitanssi (F), U = jännite (V)
 
 **Sarjakytkentä (vastukset)** — `R_total = R_1 + R_2 + ... + R_n`
+R_total = kokonaisresistanssi (Ω), R_1 … R_n = yksittäiset vastukset (Ω)
 
 **Rinnankytkentä (vastukset)** — `1/R_total = 1/R_1 + 1/R_2 + ... + 1/R_n`
+R_total = kokonaisresistanssi (Ω), joka on aina pienempi kuin pienin yksittäinen vastus; kahdelle vastukselle `R_total = R_1·R_2 / (R_1 + R_2)`
 
 **Sähköinen energia** — `E = P * t`
 E = energia (J), P = teho (W), t = aika (s)
@@ -81,7 +83,7 @@ P = paine (Pa), V = tilavuus (m³), n = ainemäärä (mol), R = kaasuvakio (8.31
 Q = lämpöenergia (J), m = massa (kg), c = ominaislämpökapasiteetti (J/(kg·K)), ΔT = lämpötilan muutos (K)
 
 **Lämmönsiirto (konduktio)** — `Q = k * A * ΔT * t / d`
-Q = siirtynyt lämpö (J), k = lämmönjohtavuus (W/(m·K)), A = pinta-ala (m²), ΔT = lämpötilaero (K), t = aika (s), d = paksuus (m)
+Q = siirtynyt lämpö (J), k = lämmönjohtavuus (W/(m·K), merkitään myös λ), A = pinta-ala (m²), ΔT = lämpötilaero (K), t = aika (s), d = paksuus (m)
 *Lämmönsiirto on keskeistä insinöörisovelluksissa, kuten lämmöneristyksen suunnittelussa.*
 
 **Entropian muutos** — `ΔS = Q/T`
@@ -95,13 +97,13 @@ v = aallon nopeus (m/s), f = taajuus (Hz), λ = aallonpituus (m)
 *Aalto-oppi on tärkeää esimerkiksi akustiikassa ja värähtelyjen analyysissä.*
 
 **Doppler-ilmiö** — `f' = f * (v + v_o)/(v - v_s)`
-f' = havaittu taajuus (Hz), f = alkuperäinen taajuus (Hz), v = aallon nopeus (m/s), v_o = havaitsijan nopeus (m/s), v_s = lähteen nopeus (m/s)
+f' = havaittu taajuus (Hz), f = alkuperäinen taajuus (Hz), v = aallon nopeus (m/s), v_o = havaitsijan nopeus (m/s), v_s = lähteen nopeus (m/s); v_o ja v_s ovat positiivisia, kun havaitsija ja lähde liikkuvat toisiaan kohti
 *Doppler-ilmiö on hyödyllinen esimerkiksi tutkasovelluksissa ja ääniaalloissa.*
 
 ## Optiikka
 
 **Linssikaava** — `1/f = 1/d_o + 1/d_i`
-f = polttoväli (m), d_o = kohteen etäisyys (m), d_i = kuvan etäisyys (m)
+f = polttoväli (m), d_o = kohteen etäisyys linssistä (m), d_i = kuvan etäisyys linssistä (m); kuperalla linssillä f > 0, koveralla f < 0
 *Optiikka on tärkeää esimerkiksi instrumenttien (kuten mikroskooppien) suunnittelussa.*
 
 **Valon taittuminen (Snellin laki)** — `n_1 * sin(θ_1) = n_2 * sin(θ_2)`

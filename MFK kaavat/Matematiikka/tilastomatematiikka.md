@@ -6,6 +6,23 @@
 
 Tilastomatematiikka kuvailee kerättyä aineistoa tunnusluvuilla: keskiluvut kertovat aineiston keskikohdan ja hajontaluvut sen vaihtelun. Korrelaatio ja regressio kertovat, miten kaksi muuttujaa riippuvat toisistaan. Datasta tulee näin koneoppimisen ja data-analytiikan pohja.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `n, N` | otoksen koko ja perusjoukon koko | kpl |
+| `xᵢ, yᵢ` | i:s havaintoarvo | kuten muuttuja |
+| `fᵢ` | arvon xᵢ frekvenssi (esiintymiskertojen määrä) | kpl |
+| `Σ` | summa yli kaikkien havaintojen (i = 1 … n) | – |
+| `x̄, ȳ` | otoksen keskiarvo ("x-viiva") | kuten muuttuja |
+| `μ` | perusjoukon keskiarvo | kuten muuttuja |
+| `Md, Mo` | mediaani ja moodi (tyyppiarvo) | kuten muuttuja |
+| `s², s` | otoksen varianssi ja keskihajonta (jakaja n − 1) | yksikkö², yksikkö |
+| `σ², σ` | perusjoukon varianssi ja keskihajonta (jakaja N) | yksikkö², yksikkö |
+| `r` | Pearsonin korrelaatiokerroin, −1 … 1 | – |
+| `r²` | selitysaste | – (%) |
+| `a, b` | regressiosuoran y = ax + b kulmakerroin ja vakiotermi | y:n yks./x:n yks., y:n yks. |
+
 ## Peruskäsitteet
 
 - **Perusjoukko (populaatio):** kaikki tutkittavat alkiot, koko `N`

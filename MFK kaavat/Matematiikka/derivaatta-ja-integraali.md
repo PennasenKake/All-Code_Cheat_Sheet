@@ -6,6 +6,23 @@
 
 Derivaatta kertoo funktion **muutosnopeuden** eli kuvaajan tangentin kulmakertoimen. Integraali on derivoinnin käänteistoimitus, ja määrätty integraali antaa **pinta-alan** käyrän alla.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `f(x), g(x)` | funktio (g usein yhdistetyn funktion sisäfunktio) | – |
+| `f'(x), y', dy/dx, Df(x)` | derivaatta eli muutosnopeus, kaikki tarkoittavat samaa | – |
+| `h` | derivaatan määritelmässä pieni lisäys x:ään, h → 0 | – |
+| `c` | vakio, eli luku joka ei riipu x:stä | – |
+| `n` | potenssin eksponentti (xⁿ) | – |
+| `x₀` | tarkasteltava kohta, esim. tangentin sivuamispiste | – |
+| `F(x)` | integraalifunktio, jolle F'(x) = f(x) | – |
+| `C` | integroimisvakio: mikä tahansa vakio, koska vakion derivaatta on 0 | – |
+| `∫ f(x) dx` | integraali; dx kertoo, minkä muuttujan suhteen integroidaan | – |
+| `a, b` | määrätyn integraalin ala- ja yläraja (∫ₐᵇ) | – |
+| `A` | pinta-ala | – |
+| `n, Δx` | suorakulmioiden lukumäärä ja yhden leveys, Δx = (b − a)/n | – |
+
 ## Derivaatan määritelmä
 
 `f'(x) = lim(h→0) ( f(x + h) - f(x) ) / h`
@@ -76,7 +93,7 @@ U'(π/3) = √3·½ - ½·(√3/2) = √3/4
 | `f(x)` | `∫ f(x) dx` |
 |---|---|
 | `xⁿ` (n ≠ −1) | `xⁿ⁺¹ / (n + 1) + C` |
-| `1/x` | `ln|x| + C` |
+| `1/x` | `ln\|x\| + C` |
 | `eˣ` | `eˣ + C` |
 | `e^(ax)` | `(1/a)·e^(ax) + C` |
 | `sin x` | `-cos x + C` |

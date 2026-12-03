@@ -17,6 +17,24 @@ Differentiaaliyhtälö (DY) on yhtälö, jossa on tuntematon funktio `y`, sen de
 
 **Yleinen ratkaisu** sisältää vakion `C` (2. kertaluvussa `C₁` ja `C₂`). **Alkuehto**, esim. `y(0) = 2`, kiinnittää vakion → **yksityisratkaisu**.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `y = y(x)` | tuntematon funktio, joka ratkaistaan | – |
+| `y', y'', y⁽ⁿ⁾` | y:n 1., 2. ja n:s derivaatta x:n suhteen | – |
+| `C, C₁, C₂` | vakioita, jotka kiinnitetään alkuehdoilla | – |
+| `f(x), g(x), g(y)` | annettuja funktioita yhtälössä (taulukon tyypeissä) | – |
+| `F(x)` | f(x):n integraalifunktio, F(x) = ∫ f(x) dx | – |
+| `a, b, c` | vakiokertoimet, eli luvut derivaattojen edessä | – |
+| `k` | karakteristisen yhtälön juuri (yrite y = eᵏˣ) | – |
+| `y_H` | homogeenisen yhtälön (oikea puoli = 0) yleinen ratkaisu | – |
+| `y_T` | täydellisen yhtälön yksittäisratkaisu, joka löydetään yritteellä | – |
+| `A, B` | yritteen tuntemattomat kertoimet | – |
+| `j (tai i)` | imaginääriyksikkö, j² = −1 | – |
+| `α ± βj` | kompleksinen juuri: α on reaaliosa, β imaginaariosa | – |
+| `e ≈ 2,71828` | Neperin luku, luonnollisen logaritmin kantaluku | – |
+
 ## Ratkaisutavat tyypeittäin
 
 | Tyyppi | Yhtälö | Ratkaisu |
@@ -24,8 +42,8 @@ Differentiaaliyhtälö (DY) on yhtälö, jossa on tuntematon funktio `y`, sen de
 | 1. Perustapaus (suoraan integroituva) | `y' = f(x)` | `y = ∫ f(x) dx + C` |
 | 2. Separoituva | `y' = f(x) · g(y)` | `∫ 1/g(y) dy = ∫ f(x) dx + C` |
 | 3. Lineaarinen 1. kertaluku | `y' + f(x)·y = g(x)` | `y = e^(-F(x)) · ( ∫ g(x)·e^(F(x)) dx + C )`, missä `F(x) = ∫ f(x) dx` |
-| 4. Vakiokertoiminen 1. kertaluku | `y' + a·y = g(x)` | `y = y_h + y_t`, missä `y_h = C·e^(-ax)` ja `y_t` on yrite |
-| 5. Vakiokertoiminen 2. kertaluku | `y'' + a·y' + b·y = g(x)` | `y = y_h + y_t`, `y_h` karakteristisesta yhtälöstä `k² + ak + b = 0` |
+| 4. Vakiokertoiminen 1. kertaluku | `y' + a·y = g(x)` | `y = y_H + y_T`, missä `y_H = C·e^(-ax)` ja `y_T` on yrite |
+| 5. Vakiokertoiminen 2. kertaluku | `y'' + a·y' + b·y = g(x)` | `y = y_H + y_T`, `y_H` karakteristisesta yhtälöstä `k² + ak + b = 0` |
 
 ## Separoituva DY askel askeleelta
 
