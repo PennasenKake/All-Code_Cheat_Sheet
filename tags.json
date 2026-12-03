@@ -1,7 +1,7 @@
 [
   {
     "tag": "vinkit",
-    "count": 176,
+    "count": 175,
     "anchor": "#/tags?id=vinkit",
     "cats": [
       "Vinkit"
@@ -88,11 +88,11 @@
         "href": "#/Vinkit/JavaScript-React/csv-vienti-reactissa.md"
       },
       {
-        "title": "Cookies vs JWT -vertailu",
+        "title": "Cookies vs JWT: autentikaatiokulut",
         "href": "#/Vinkit/Backend-API/cookies-vs-jwt-vertailu.md"
       },
       {
-        "title": "Cookies vs JWT -vertailu (toinen versio)",
+        "title": "Cookies vs JWT: turvallisuusvertailutaulukko",
         "href": "#/Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md"
       },
       {
@@ -193,7 +193,7 @@
       },
       {
         "title": "Frontend-kehittäjän roadmap 2026",
-        "href": "#/Vinkit/DevOps/frontend-kehittajan-roadmap-2026.md"
+        "href": "#/Vinkit/Ura/frontend-kehittajan-roadmap-2026.md"
       },
       {
         "title": "HTML/CSS/JS-aloittelijaprojektit",
@@ -372,10 +372,6 @@
         "href": "#/Vinkit/Backend-API/miksi-tietokantakyselyt-hidastuvat.md"
       },
       {
-        "title": "Miksi useimmat kehittäjät eivät koskaan tule työmarkkinakelpoisiksi",
-        "href": "#/Vinkit/Projekti-ideat/mainos-100-ohjelmointiprojektille.md"
-      },
-      {
         "title": "Mikä tekee dashboardista hyvän?",
         "href": "#/Vinkit/UX-Suunnittelu/mika-tekee-dashboardista-hyvan.md"
       },
@@ -408,12 +404,12 @@
         "href": "#/Vinkit/Backend-API/nextjs-backend-aloittelijaprojektit.md"
       },
       {
-        "title": "Next.js Middleware -opas",
-        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas.md"
+        "title": "Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)",
+        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md"
       },
       {
-        "title": "Next.js Middleware -opas (toinen versio)",
-        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md"
+        "title": "Next.js Middleware: pikaopas",
+        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas.md"
       },
       {
         "title": "No-code vs. vibe coding -vertailutaulukko",
@@ -669,7 +665,7 @@
       },
       {
         "title": "Tulevaisuuden tech-urat",
-        "href": "#/Vinkit/DevOps/tulevaisuuden-tech-urat.md"
+        "href": "#/Vinkit/Ura/tulevaisuuden-tech-urat.md"
       },
       {
         "title": "UX-suunnittelun do's ja don'ts",
@@ -859,12 +855,12 @@
         "href": "#/JavaScript/perusteet/functions.js.md"
       },
       {
-        "title": "helloWorld.js",
-        "href": "#/JavaScript/perusteet/helloWorld.js.md"
-      },
-      {
         "title": "hello_world.js",
         "href": "#/JavaScript/perusteet/hello_world.js.md"
+      },
+      {
+        "title": "js_perussyntaksi.js",
+        "href": "#/JavaScript/perusteet/js_perussyntaksi.js.md"
       },
       {
         "title": "json_examples.js",
@@ -915,8 +911,8 @@
         "href": "#/JavaScript/perusteet/template_literals.js.md"
       },
       {
-        "title": "uploanFunc.js",
-        "href": "#/JavaScript/valmiit/uploanFunc.js.md"
+        "title": "uploadFunc.js",
+        "href": "#/JavaScript/valmiit/uploadFunc.js.md"
       },
       {
         "title": "variables_and_types.js",
@@ -1114,12 +1110,12 @@
         "href": "#/Python/frameworks/FastApi/test_main.py.md"
       },
       {
-        "title": "tictac.py",
-        "href": "#/Python/projects/tictac.py.md"
+        "title": "tictac_kaksinpeli.py",
+        "href": "#/Python/projects/tictac_kaksinpeli.py.md"
       },
       {
-        "title": "tictac1.py",
-        "href": "#/Python/projects/tictac1.py.md"
+        "title": "tictac_vs_kone.py",
+        "href": "#/Python/projects/tictac_vs_kone.py.md"
       },
       {
         "title": "user.py",
@@ -1133,7 +1129,7 @@
   },
   {
     "tag": "html",
-    "count": 47,
+    "count": 45,
     "anchor": "#/tags?id=html",
     "cats": [
       "Html"
@@ -1160,8 +1156,8 @@
         "href": "#/Html/CSS/asettelut.css.md"
       },
       {
-        "title": "backround.css",
-        "href": "#/Html/CSS/backround.css.md"
+        "title": "background.css",
+        "href": "#/Html/CSS/background.css.md"
       },
       {
         "title": "basic.html",
@@ -1244,14 +1240,6 @@
         "href": "#/Html/projektit/Ajastin/index.html.md"
       },
       {
-        "title": "kuva.jpg",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md"
-      },
-      {
-        "title": "kuva.jpg",
-        "href": "#/Html/Esimerkit/kuva.jpg.md"
-      },
-      {
         "title": "layouts",
         "href": "#/Html/Layoutit/layouts.md"
       },
@@ -1331,7 +1319,7 @@
   },
   {
     "tag": "projekti-ideat",
-    "count": 43,
+    "count": 42,
     "anchor": "#/tags?id=projekti-ideat",
     "cats": [
       "Vinkit"
@@ -1470,10 +1458,6 @@
         "href": "#/Vinkit/Projekti-ideat/ml-projektin-kansiorakenne.md"
       },
       {
-        "title": "Miksi useimmat kehittäjät eivät koskaan tule työmarkkinakelpoisiksi",
-        "href": "#/Vinkit/Projekti-ideat/mainos-100-ohjelmointiprojektille.md"
-      },
-      {
         "title": "Node.js-projektin kansiorakenne (frontend/backend-jako)",
         "href": "#/Vinkit/Projekti-ideat/nodejs-projektin-kansiorakenne.md"
       },
@@ -1572,12 +1556,12 @@
         "href": "#/Vinkit/JavaScript-React/navigointi-link-komponentilla.md"
       },
       {
-        "title": "Next.js Middleware -opas",
-        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas.md"
+        "title": "Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)",
+        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md"
       },
       {
-        "title": "Next.js Middleware -opas (toinen versio)",
-        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md"
+        "title": "Next.js Middleware: pikaopas",
+        "href": "#/Vinkit/JavaScript-React/nextjs-middleware-opas.md"
       },
       {
         "title": "Progressive Web Apps (service worker, manifest)",
@@ -1666,11 +1650,11 @@
         "href": "#/Vinkit/Backend-API/api-tyyppien-vertailu.md"
       },
       {
-        "title": "Cookies vs JWT -vertailu",
+        "title": "Cookies vs JWT: autentikaatiokulut",
         "href": "#/Vinkit/Backend-API/cookies-vs-jwt-vertailu.md"
       },
       {
-        "title": "Cookies vs JWT -vertailu (toinen versio)",
+        "title": "Cookies vs JWT: turvallisuusvertailutaulukko",
         "href": "#/Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md"
       },
       {
@@ -1765,7 +1749,7 @@
   },
   {
     "tag": "css",
-    "count": 25,
+    "count": 24,
     "anchor": "#/tags?id=css",
     "cats": [
       "Html"
@@ -1780,8 +1764,8 @@
         "href": "#/Html/CSS/asettelut.css.md"
       },
       {
-        "title": "backround.css",
-        "href": "#/Html/CSS/backround.css.md"
+        "title": "background.css",
+        "href": "#/Html/CSS/background.css.md"
       },
       {
         "title": "border.css",
@@ -1830,10 +1814,6 @@
       {
         "title": "index.html",
         "href": "#/Html/CSS/esimerkkej%C3%A4/esim1/index.html.md"
-      },
-      {
-        "title": "kuva.jpg",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md"
       },
       {
         "title": "rtl-text.css",
@@ -2113,7 +2093,7 @@
   },
   {
     "tag": "devops",
-    "count": 14,
+    "count": 12,
     "anchor": "#/tags?id=devops",
     "cats": [
       "Vinkit"
@@ -2140,10 +2120,6 @@
         "href": "#/Vinkit/DevOps/devsecops-ja-tietoturva-automaatio-projektilista.md"
       },
       {
-        "title": "Frontend-kehittäjän roadmap 2026",
-        "href": "#/Vinkit/DevOps/frontend-kehittajan-roadmap-2026.md"
-      },
-      {
         "title": "Ilmaiset full-stack hosting-alustat",
         "href": "#/Vinkit/DevOps/ilmaiset-full-stack-hosting-alustat.md"
       },
@@ -2162,10 +2138,6 @@
       {
         "title": "Koodaus-, esikatselu- ja julkaisualustat",
         "href": "#/Vinkit/DevOps/koodaus-esikatselu-julkaisualustat.md"
-      },
-      {
-        "title": "Tulevaisuuden tech-urat",
-        "href": "#/Vinkit/DevOps/tulevaisuuden-tech-urat.md"
       },
       {
         "title": "VS Code -laajennukset kehittäjille",
@@ -2408,44 +2380,6 @@
     ]
   },
   {
-    "tag": "esim2-resp",
-    "count": 7,
-    "anchor": "#/tags?id=esim2-resp",
-    "cats": [
-      "Html"
-    ],
-    "pages": [
-      {
-        "title": "flexmenu.css",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/flexmenu.css.md"
-      },
-      {
-        "title": "grid.css",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/grid.css.md"
-      },
-      {
-        "title": "image.css",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/image.css.md"
-      },
-      {
-        "title": "index-flexmenu.html",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-flexmenu.html.md"
-      },
-      {
-        "title": "index-grid.html",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-grid.html.md"
-      },
-      {
-        "title": "index-image.html",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-image.html.md"
-      },
-      {
-        "title": "kuva.jpg",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md"
-      }
-    ]
-  },
-  {
     "tag": "formsit",
     "count": 7,
     "anchor": "#/tags?id=formsit",
@@ -2518,6 +2452,40 @@
       {
         "title": "socket_io",
         "href": "#/JavaScript/Socket/socket_io.md"
+      }
+    ]
+  },
+  {
+    "tag": "esim2-resp",
+    "count": 6,
+    "anchor": "#/tags?id=esim2-resp",
+    "cats": [
+      "Html"
+    ],
+    "pages": [
+      {
+        "title": "flexmenu.css",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/flexmenu.css.md"
+      },
+      {
+        "title": "grid.css",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/grid.css.md"
+      },
+      {
+        "title": "image.css",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/image.css.md"
+      },
+      {
+        "title": "index-flexmenu.html",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-flexmenu.html.md"
+      },
+      {
+        "title": "index-grid.html",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-grid.html.md"
+      },
+      {
+        "title": "index-image.html",
+        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-image.html.md"
       }
     ]
   },
@@ -2640,24 +2608,6 @@
     ]
   },
   {
-    "tag": "kuva",
-    "count": 2,
-    "anchor": "#/tags?id=kuva",
-    "cats": [
-      "Html"
-    ],
-    "pages": [
-      {
-        "title": "kuva.jpg",
-        "href": "#/Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md"
-      },
-      {
-        "title": "kuva.jpg",
-        "href": "#/Html/Esimerkit/kuva.jpg.md"
-      }
-    ]
-  },
-  {
     "tag": "layoutit",
     "count": 2,
     "anchor": "#/tags?id=layoutit",
@@ -2730,6 +2680,24 @@
     ]
   },
   {
+    "tag": "ura",
+    "count": 2,
+    "anchor": "#/tags?id=ura",
+    "cats": [
+      "Vinkit"
+    ],
+    "pages": [
+      {
+        "title": "Frontend-kehittäjän roadmap 2026",
+        "href": "#/Vinkit/Ura/frontend-kehittajan-roadmap-2026.md"
+      },
+      {
+        "title": "Tulevaisuuden tech-urat",
+        "href": "#/Vinkit/Ura/tulevaisuuden-tech-urat.md"
+      }
+    ]
+  },
+  {
     "tag": "valmiit",
     "count": 2,
     "anchor": "#/tags?id=valmiit",
@@ -2742,8 +2710,8 @@
         "href": "#/JavaScript/valmiit/password.js.md"
       },
       {
-        "title": "uploanFunc.js",
-        "href": "#/JavaScript/valmiit/uploanFunc.js.md"
+        "title": "uploadFunc.js",
+        "href": "#/JavaScript/valmiit/uploadFunc.js.md"
       }
     ]
   },

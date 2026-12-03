@@ -16,9 +16,9 @@
 <p class="cover-buttons"><a href="#/README">Selaa muistilappuja</a><a href="https://github.com/PennasenKake/All-Code_Cheat_Sheet" target="_blank" rel="noopener">GitHub</a></p>
 
 <div class="quick-actions">
-  <a href="#/README?id=python">🐍 Avaa Python-esimerkit</a>
-  <a href="#/README?id=javascript">🟨 Avaa JavaScript-esimerkit</a>
-  <a href="#/README?id=vinkit">💡 Avaa AI-agenttioppaat</a>
+  <a href="#/Python/_index">🐍 Avaa Python-esimerkit</a>
+  <a href="#/JavaScript/_index">🟨 Avaa JavaScript-esimerkit</a>
+  <a href="#/Vinkit/_index">💡 Avaa vinkit ja oppaat</a>
   <a href="#/tags">🏷️ Näytä kaikki tunnisteet</a>
 </div>
 

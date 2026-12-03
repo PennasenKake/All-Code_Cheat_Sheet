@@ -139,11 +139,12 @@ def main():
         ext = src.suffix.lower()
         if ext not in CODE_LANGS and ext not in IMAGE_EXTS:
             continue
-        rel_parts = src.relative_to(ROOT).parts
-        if ext in IMAGE_EXTS and rel_parts and rel_parts[0] == "Vinkit":
-            # Vinkit-kuvat ovat aina upotettuna suoraan niiden omaan sisalto-
-            # sivuun (![...](kuva.jpg)) - erillinen "katselusivu" niille on
-            # vain paallekkaista roskaa sivupalkissa/sisallysluettelossa.
+        if ext in IMAGE_EXTS:
+            # Kuvat ovat aina upotettuna niitä käyttävään sivuun tai
+            # esimerkkiin (esim. Vinkit-infografiikat, HTML-esimerkkien
+            # kuva.jpg). Erillinen "katselusivu" kuvalle on vain
+            # päällekkäistä roskaa sivupalkissa/sisällysluettelossa.
+            # Vanhat kuvasivut poistuvat alla orpoina.
             continue
 
         wrapper = wrapper_path(src)

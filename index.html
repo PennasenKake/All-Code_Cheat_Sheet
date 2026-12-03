@@ -18,6 +18,15 @@
   <title>All-Code Cheat Sheet</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
   <meta name="description" content="Koodin muistilappuja ja esimerkkejä usealle eri kielelle, suomeksi." />
+  <link rel="canonical" href="https://pennasenkake.github.io/All-Code_Cheat_Sheet/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fi_FI" />
+  <meta property="og:site_name" content="All-Code Cheat Sheet" />
+  <meta property="og:title" content="All-Code Cheat Sheet: koodin muistilaput suomeksi" />
+  <meta property="og:description" content="Yli 300 muistilappua ja esimerkkiä: Python, JavaScript/React, HTML & CSS, SQL, Bash, Docker, backend, DevOps ja tekoäly. Selitykset suomeksi." />
+  <meta property="og:url" content="https://pennasenkake.github.io/All-Code_Cheat_Sheet/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#09090b" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -1075,6 +1084,76 @@
         text-align: center;
       }
     }
+    /* --- Kontrasti- ja sivupalkkikorjaukset ---
+       Docsifyn vue.css-teeman omat säännöt (.sidebar ul li a,
+       .sidebar ul li.active > a, .markdown-section h1-h6) ovat
+       spesifisempiä kuin yllä olevat, joten ne voittivat: aktiivisen
+       kohdan teksti oli korostevärillä korostevärin päällä (näkymätön),
+       sivupalkin linkit #505d6b tummalla pohjalla ja otsikot #2c3e50.
+       Sama spesifisyys + myöhempi sijainti -> nämä voittavat. */
+    .sidebar ul li a,
+    .sidebar-nav ul li a {
+      color: var(--text-soft);
+    }
+    .sidebar ul li a:hover,
+    .sidebar-nav ul li a:hover {
+      color: var(--text);
+    }
+    .sidebar ul li.active > a,
+    .sidebar-nav ul li.active > a {
+      color: #fff !important;
+      border-right: none;
+      font-weight: 600;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+    .sidebar-nav > ul > li,
+    .sidebar-nav > ul > li > a,
+    .sidebar-nav > ul > li > p {
+      color: var(--text);
+    }
+    .markdown-section h1,
+    .markdown-section h2,
+    .markdown-section h3,
+    .markdown-section h4,
+    .markdown-section h5,
+    .markdown-section h6,
+    .markdown-section strong {
+      color: var(--text);
+    }
+    /* vue.css: .anchor span { color: #34495e } -> otsikot lähes näkymättömiä
+       tummassa teemassa. Otsikon teksti on ankkurilinkin <span>-elementissä. */
+    .markdown-section .anchor span {
+      color: inherit;
+    }
+    .markdown-section blockquote {
+      color: var(--text-soft);
+      border-left-color: var(--accent);
+    }
+    /* Sivupalkin avaus-/sulkunappi: vue.css antaa sille vaalean
+       taustan (rgba(255,255,255,.8)), joka näkyi tummassa teemassa
+       vaaleana palkkina vasemmassa alakulmassa. */
+    .sidebar-toggle {
+      background-color: var(--bg-soft) !important;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+    .sidebar-toggle .sidebar-toggle-button span {
+      background-color: var(--text-soft);
+    }
+    .sidebar-toggle:hover .sidebar-toggle-button {
+      opacity: 1;
+    }
+    .sidebar-toggle .sidebar-toggle-button:hover span {
+      background-color: var(--accent);
+    }
+    /* noscript-varasisältö (näkyy vain ilman JavaScriptiä) */
+    .noscript-fallback {
+      max-width: 720px;
+      margin: 100px auto 40px;
+      padding: 0 20px;
+      line-height: 1.7;
+    }
+    .noscript-fallback a { color: var(--accent); }
   </style>
 </head>
 <body>
@@ -1092,6 +1171,20 @@
     </div>
   </header>
   <div id="app">Ladataan…</div>
+  <noscript>
+    <div class="noscript-fallback">
+      <h1>All-Code Cheat Sheet</h1>
+      <p>Koodin muistilappuja, valmiita esimerkkejä ja pieniä projekteja suomeksi:
+      Python, JavaScript ja React, HTML &amp; CSS, SQL, Bash, Docker, Java,
+      backend ja API:t, DevOps, järjestelmäsuunnittelu sekä tekoäly ja koneoppiminen.</p>
+      <p>Sivusto tarvitsee JavaScriptin. Kaikki sisältö on luettavissa myös
+      suoraan GitHubissa:</p>
+      <ul>
+        <li><a href="https://github.com/PennasenKake/All-Code_Cheat_Sheet#readme">Sisällysluettelo (README)</a></li>
+        <li><a href="https://github.com/PennasenKake/All-Code_Cheat_Sheet">Lähdekoodi ja kaikki muistilaput</a></li>
+      </ul>
+    </div>
+  </noscript>
   <script>
     (function () {
       var btn = document.getElementById('theme-toggle');
@@ -1139,6 +1232,20 @@
       },
       formatUpdated: '{MM}/{DD}/{YYYY}',
       plugins: [
+        function (hook, vm) {
+          // Välilehden otsikko: "<sivun H1> · All-Code Cheat Sheet".
+          // Docsify otti otsikon sivupalkin aktiivisesta linkistä, jolloin
+          // README-sivulla luki aina "Etusivu" eikä sivuston nimeä ollut.
+          var SITE = 'All-Code Cheat Sheet';
+          hook.doneEach(function () {
+            var path = (vm.route && vm.route.path) || '/';
+            var h1 = document.querySelector('.markdown-section h1');
+            var title = h1 ? h1.textContent.trim() : '';
+            document.title = (path === '/' || !title || title === SITE)
+              ? SITE
+              : title + ' · ' + SITE;
+          });
+        },
         function (hook) {
           // suurenna kuvat klikkaamalla (medium-zoom), ladattu erikseen alla
           hook.doneEach(function () {

@@ -1,6 +1,6 @@
 <!-- tags: vinkit, javascript-react -->
 
-# Next.js Middleware -opas
+# Next.js Middleware: pikaopas
 
 > Lähde: ulkoinen materiaali (tallennettu sosiaalisesta mediasta), ei sivuston omaa sisältöä.
 

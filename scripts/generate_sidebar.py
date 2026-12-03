@@ -10,11 +10,13 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
+from display_names import CATEGORY_PAGE, sub_display, top_display
+
 ROOT = Path(__file__).resolve().parent.parent
 SIDEBAR = ROOT / "_sidebar.md"
 
 SKIP_DIRS = {".git", ".github", "scripts", "_site", "site", "_to_delete", "_to_delete_trash"}
-SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes"}
+SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes", CATEGORY_PAGE}
 CONTENT_EXTS = {".md", ".txt"}
 
 
@@ -53,8 +55,8 @@ def build_dir_tree(files, base: Path) -> dict:
 
 def emit_tree(node: dict, depth: int, lines: list) -> None:
     indent = "  " * depth
-    for dirname in sorted(k for k in node if k != "__files__"):
-        lines.append(f"{indent}- {dirname}")
+    for dirname in sorted((k for k in node if k != "__files__"), key=lambda k: sub_display(k).lower()):
+        lines.append(f"{indent}- {sub_display(dirname)}")
         emit_tree(node[dirname], depth + 1, lines)
     file_items = []
     for f in node.get("__files__", []):
@@ -83,7 +85,8 @@ def build_sidebar() -> str:
         )
         if not files:
             continue
-        lines.append(f"- {d.name}")
+        index_href = quote(f"{d.name}/{CATEGORY_PAGE}", safe="/")
+        lines.append(f"- [{top_display(d.name)}]({index_href})")
         tree = build_dir_tree(files, d)
         emit_tree(tree, 1, lines)
 

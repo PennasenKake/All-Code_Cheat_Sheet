@@ -17,23 +17,10 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
+from display_names import CATEGORY_PAGE, TOP_LEVEL
+
 TAG_COMMENT_RE = re.compile(r"^<!--\s*tags:.*-->\s*$", re.IGNORECASE)
 HEADING_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
-
-# Vastaa docsifyn omaa otsikko-id:n muodostustapaa (src/core/render/slugify.js),
-# jotta kategoriakortin linkki (#/README?id=<slug>) osuu oikeasti README.md:n
-# "### <kategoria>" -otsikon docsifyn generoimaan ankkuriin.
-_SLUG_PUNCT_RE = re.compile(
-    "[\u2000-\u206f\u2e00-\u2e7f\\\\'!\"#$%&()*+,./:;<=>?@\\[\\]^`{|}~]"
-)
-
-
-def docsify_slugify(text: str) -> str:
-    slug = text.strip().lower()
-    slug = _SLUG_PUNCT_RE.sub("", slug)
-    slug = re.sub(r"\s", "-", slug)
-    slug = re.sub(r"^(\d)", r"_\1", slug)
-    return slug
 
 
 def strip_leading_comment(text: str) -> str:
@@ -56,22 +43,11 @@ def first_heading_or_name(path: Path) -> str:
 ROOT = Path(__file__).resolve().parent.parent
 
 SKIP_DIRS = {".git", ".github", "scripts", "_site", "site", "_to_delete", "_to_delete_trash"}
-SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes"}
+SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes", CATEGORY_PAGE}
 CONTENT_EXTS = {".md", ".txt"}
 
-# kansionimi -> (nayttonimi, lyhenne-badge, aksenttivari)
-DISPLAY = {
-    "Bash":         ("Bash",        "sh", "#f59e0b"),
-    "Docker_":      ("Docker",      "Do", "#22d3ee"),
-    "Excelit":      ("Excel",       "Xl", "#22c55e"),
-    "Html":         ("HTML & CSS",  "H",  "#fb923c"),
-    "Java":         ("Java",        "Jv", "#f97316"),
-    "JavaScript":   ("JavaScript",  "JS", "#eab308"),
-    "MFK kaavat":   ("MFK-kaavat",  "fx", "#38bdf8"),
-    "Python":       ("Python",      "Py", "#3b82f6"),
-    "SQL":          ("SQL",         "Db", "#a855f7"),
-    "Vinkit":       ("Vinkit",      "Vi", "#ec4899"),
-}
+# kansionimi -> (nayttonimi, lyhenne-badge, aksenttivari): ks. display_names.py
+DISPLAY = TOP_LEVEL
 
 # Visuaalinen ryhmittely etusivun kategoriakortteja varten. Kansiorakenne
 # (ja siis kaikki URL:t/linkit) pysyy TÄYSIN ennallaan - tämä vaikuttaa
@@ -133,9 +109,11 @@ def build_categories():
         # docsify purkaa hash-reitit decodeURIComponentilla, joten polun
         # välilyönnit ym. pitää enkoodata (mutta ei kauttaviivoja)
         first_href = "#/" + quote(first, safe="/")
-        # kortin PÄÄlinkki vie README:n omaan osioon (kaikki kategorian
-        # tiedostot listattuna), ei suoraan ensimmäiseen tiedostoon
-        anchor = "#/README?id=" + docsify_slugify(d.name)
+        # kortin PÄÄlinkki vie kategorian omalle yleiskatsaussivulle
+        # (generate_category_pages.py), jossa kaikki kategorian tiedostot
+        # on listattuna. Aiempi README-ankkuri (#/README?id=...) ei
+        # vierittänyt luotettavasti oikeaan kohtaan.
+        anchor = "#/" + quote(f"{d.name}/{CATEGORY_PAGE[:-3]}", safe="/")
         # esimerkkipaneelin nayte: ensimmainen tiedosto jossa OIKEASTI on
         # koodilohko (```...```), ei vain aakkosjarjestyksen ensimmainen -
         # muuten esim. pelkka arkkitehtuurikaavio-sivu paatyisi paneeliin

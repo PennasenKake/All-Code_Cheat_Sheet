@@ -19,11 +19,13 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
+from display_names import CATEGORY_PAGE, sub_display, top_display
+
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 
 SKIP_DIRS = {".git", ".github", "scripts", "_site", "site", "_to_delete", "_to_delete_trash"}
-SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes"}
+SKIP_FILES = {"tags.md", "requirements.txt", ".gitattributes", CATEGORY_PAGE}
 CONTENT_EXTS = {".md", ".txt"}
 
 START = "<!-- TOC:START -->"
@@ -76,8 +78,8 @@ def emit_tree(node: dict, depth: int, lines: list) -> None:
         lines.append(f"- [{title}]({href})")
     if file_items:
         lines.append("")
-    for dirname in sorted(k for k in node if k != "__files__"):
-        lines.append(f"{'#' * heading_level} {dirname}\n")
+    for dirname in sorted((k for k in node if k != "__files__"), key=lambda k: sub_display(k).lower()):
+        lines.append(f"{'#' * heading_level} {sub_display(dirname)}\n")
         emit_tree(node[dirname], depth + 1, lines)
 
 
@@ -95,7 +97,7 @@ def build_toc() -> str:
             and p.suffix.lower() in CONTENT_EXTS
             and p.name not in SKIP_FILES
         )
-        lines.append(f"### {d.name}\n")
+        lines.append(f"### {top_display(d.name)}\n")
         if not files:
             lines.append("Ei viela sisaltoa.\n")
             continue

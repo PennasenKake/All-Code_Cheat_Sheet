@@ -1,8 +1,8 @@
 <!-- tags: javascript, valmiit -->
 
-# uploanFunc.js
+# uploadFunc.js
 
-[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/JavaScript/valmiit/uploanFunc.js)
+[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/JavaScript/valmiit/uploadFunc.js)
 
 ```javascript
 
