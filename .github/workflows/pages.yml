@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Regeneroi README, _sidebar.md, tags.md, koodisivut ja kategoriat
+      - name: Regeneroi README, _sidebar.md, tags.md, koodisivut, kategoriat ja kategoriasivut
         run: |
           python3 scripts/add_tags.py
           python3 scripts/generate_code_pages.py
@@ -26,6 +26,7 @@ jobs:
           python3 scripts/generate_sidebar.py
           python3 scripts/generate_readme.py
           python3 scripts/generate_categories.py
+          python3 scripts/generate_category_pages.py
 
       - name: Committaa muutokset, jos niitä syntyi
         run: |

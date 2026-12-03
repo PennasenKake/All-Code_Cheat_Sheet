@@ -1,4 +1,4 @@
-<!-- tags: vinkit, devops -->
+<!-- tags: vinkit, ura -->
 
 # Frontend-kehittäjän roadmap 2026
 

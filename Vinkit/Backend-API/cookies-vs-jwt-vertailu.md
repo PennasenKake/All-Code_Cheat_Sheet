@@ -1,6 +1,6 @@
 <!-- tags: vinkit, backend-api -->
 
-# Cookies vs JWT -vertailu
+# Cookies vs JWT: autentikaatiokulut
 
 > Lähde: ulkoinen materiaali (tallennettu sosiaalisesta mediasta), ei sivuston omaa sisältöä.
 

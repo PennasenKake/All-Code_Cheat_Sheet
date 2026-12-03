@@ -1,8 +1,8 @@
 <!-- tags: python -->
 
-# tictac.py
+# tictac_kaksinpeli.py
 
-[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Python/projects/tictac.py)
+[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Python/projects/tictac_kaksinpeli.py)
 
 ```python
 import pygame as pg

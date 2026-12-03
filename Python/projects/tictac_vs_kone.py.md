@@ -1,8 +1,8 @@
 <!-- tags: python -->
 
-# tictac1.py
+# tictac_vs_kone.py
 
-[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Python/projects/tictac1.py)
+[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Python/projects/tictac_vs_kone.py)
 
 ```python
 import pygame as pg

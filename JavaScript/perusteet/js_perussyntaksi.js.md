@@ -1,8 +1,8 @@
 <!-- tags: javascript -->
 
-# helloWorld.js
+# js_perussyntaksi.js
 
-[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/JavaScript/perusteet/helloWorld.js)
+[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/JavaScript/perusteet/js_perussyntaksi.js)
 
 ```javascript
 

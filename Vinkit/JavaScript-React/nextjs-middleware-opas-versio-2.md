@@ -1,6 +1,6 @@
 <!-- tags: vinkit, javascript-react -->
 
-# Next.js Middleware -opas (toinen versio)
+# Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)
 
 > Lähde: ulkoinen materiaali (tallennettu sosiaalisesta mediasta), ei sivuston omaa sisältöä.
 

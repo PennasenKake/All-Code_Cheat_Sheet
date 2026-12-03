@@ -1,4 +1,4 @@
-<!-- tags: vinkit, devops -->
+<!-- tags: vinkit, ura -->
 
 # Tulevaisuuden tech-urat
 

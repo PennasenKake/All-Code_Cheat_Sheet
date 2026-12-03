@@ -1,18 +1,22 @@
 - [Etusivu](/)
 - [Tunnisteet (tags)](tags.md)
 
-- Bash
+- [Bash](Bash/_index.md)
   - [Bash Cheat Sheet](Bash/bash_cheat_sheet.md)
-- Docker_
+- [Docker](Docker_/_index.md)
   - [docker](Docker_/docker.md)
-- Excelit
+- [Excel](Excelit/_index.md)
   - [Excel Cheat Sheet insinööreille](Excelit/excel_cheat_sheet.md)
   - [Excel-pikanäppäimet insinööreille](Excelit/excel_shortcuts.md)
   - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
-- Html
+- [HTML & CSS](Html/_index.md)
+  - Asettelut
+    - Taulukot
+      - [table.html](Html/Layoutit/table/table.html.md)
+    - [layouts](Html/Layoutit/layouts.md)
   - CSS
-    - esimerkkejä
-      - esim1
+    - CSS-esimerkit
+      - Esimerkki 1: tekstin tyylit
         - [code-style.css](Html/CSS/esimerkkej%C3%A4/esim1/code-style.css.md)
         - [highlight-heading.css](Html/CSS/esimerkkej%C3%A4/esim1/highlight-heading.css.md)
         - [hyphenation.css](Html/CSS/esimerkkej%C3%A4/esim1/hyphenation.css.md)
@@ -21,24 +25,23 @@
         - [text-align-last.css](Html/CSS/esimerkkej%C3%A4/esim1/text-align-last.css.md)
         - [text-emphasis.css](Html/CSS/esimerkkej%C3%A4/esim1/text-emphasis.css.md)
         - [text-style.css](Html/CSS/esimerkkej%C3%A4/esim1/text-style.css.md)
-      - esim2 resp
+      - Esimerkki 2: responsiivinen sivu
         - [flexmenu.css](Html/CSS/esimerkkej%C3%A4/esim2%20resp/flexmenu.css.md)
         - [grid.css](Html/CSS/esimerkkej%C3%A4/esim2%20resp/grid.css.md)
         - [image.css](Html/CSS/esimerkkej%C3%A4/esim2%20resp/image.css.md)
         - [index-flexmenu.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-flexmenu.html.md)
         - [index-grid.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-grid.html.md)
         - [index-image.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-image.html.md)
-        - [kuva.jpg](Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md)
     - [animations.css](Html/CSS/animations.css.md)
     - [asettelut.css](Html/CSS/asettelut.css.md)
-    - [backround.css](Html/CSS/backround.css.md)
+    - [background.css](Html/CSS/background.css.md)
     - [border.css](Html/CSS/border.css.md)
     - [fontit.css](Html/CSS/fontit.css.md)
     - [sarakkeet.css](Html/CSS/sarakkeet.css.md)
     - [styles.css](Html/CSS/styles.css.md)
     - [teksti.css](Html/CSS/teksti.css.md)
-  - Esimerkit
-    - formsit
+  - HTML-esimerkit
+    - Lomakkeet
       - [appointment-form.html](Html/Esimerkit/formsit/appointment-form.html.md)
       - [feedback-form.html](Html/Esimerkit/formsit/feedback-form.html.md)
       - [file-upload-form.html](Html/Esimerkit/formsit/file-upload-form.html.md)
@@ -48,40 +51,27 @@
       - [index.html](Html/Esimerkit/formsit/index.html.md)
     - [basic.html](Html/Esimerkit/basic.html.md)
     - [HTML-multimediatagit](Html/Esimerkit/multimedia.md)
-    - [kuva.jpg](Html/Esimerkit/kuva.jpg.md)
     - [multimedia.html](Html/Esimerkit/multimedia.html.md)
     - [tables.html](Html/Esimerkit/tables.html.md)
     - [Tagit.html](Html/Esimerkit/Tagit.html.md)
     - [to-do.html](Html/Esimerkit/to-do.html.md)
-  - Layoutit
-    - table
-      - [table.html](Html/Layoutit/table/table.html.md)
-    - [layouts](Html/Layoutit/layouts.md)
-  - projektit
+  - Projektit
     - Ajastin
       - [index.html](Html/projektit/Ajastin/index.html.md)
       - [main.js](Html/projektit/Ajastin/main.js.md)
       - [style.css](Html/projektit/Ajastin/style.css.md)
-    - loginform
+    - Kirjautumislomake
       - [loginForm.html](Html/projektit/loginform/loginForm.html.md)
       - [styles.css](Html/projektit/loginform/styles.css.md)
     - [rps.html](Html/projektit/rps.html.md)
     - [salasanageneraattori.html](Html/projektit/salasanageneraattori.html.md)
     - [website1.html](Html/projektit/website1.html.md)
-- Java
+- [Java](Java/_index.md)
   - [hello_world.java](Java/hello_world.java.md)
-- JavaScript
+- [JavaScript](JavaScript/_index.md)
   - Axios
     - [axios](JavaScript/Axios/axios.md)
-  - Socket
-    - [App.js](JavaScript/Socket/App.js.md)
-    - [chat-server.js](JavaScript/Socket/chat-server.js.md)
-    - [ChatNamespace.js](JavaScript/Socket/ChatNamespace.js.md)
-    - [ChatRoom.js](JavaScript/Socket/ChatRoom.js.md)
-    - [namespace-server.js](JavaScript/Socket/namespace-server.js.md)
-    - [Socket.IO Chat -esimerkki](JavaScript/Socket/notes.md)
-    - [socket_io](JavaScript/Socket/socket_io.md)
-  - framework
+  - Frameworkit
     - React
       - [App.js](JavaScript/framework/React/App.js.md)
       - [CallbackEsimerkki.js](JavaScript/framework/React/CallbackEsimerkki.js.md)
@@ -102,7 +92,7 @@
       - [TapahtumaJaTilaEsimerkki.js](JavaScript/framework/React/TapahtumaJaTilaEsimerkki.js.md)
       - [TapahtumankuuntelijaEsimerkki.js](JavaScript/framework/React/TapahtumankuuntelijaEsimerkki.js.md)
       - [TilaEsimerkki.js](JavaScript/framework/React/TilaEsimerkki.js.md)
-  - perusteet
+  - Perusteet
     - [array_basics.js](JavaScript/perusteet/array_basics.js.md)
     - [async_await.js](JavaScript/perusteet/async_await.js.md)
     - [callbacks.js](JavaScript/perusteet/callbacks.js.md)
@@ -112,7 +102,7 @@
     - [events.js](JavaScript/perusteet/events.js.md)
     - [functions.js](JavaScript/perusteet/functions.js.md)
     - [hello_world.js](JavaScript/perusteet/hello_world.js.md)
-    - [helloWorld.js](JavaScript/perusteet/helloWorld.js.md)
+    - [js_perussyntaksi.js](JavaScript/perusteet/js_perussyntaksi.js.md)
     - [json_examples.js](JavaScript/perusteet/json_examples.js.md)
     - [loops_and_conditions.js](JavaScript/perusteet/loops_and_conditions.js.md)
     - [modules.js](JavaScript/perusteet/modules.js.md)
@@ -123,19 +113,27 @@
     - [string_methods.js](JavaScript/perusteet/string_methods.js.md)
     - [template_literals.js](JavaScript/perusteet/template_literals.js.md)
     - [variables_and_types.js](JavaScript/perusteet/variables_and_types.js.md)
-  - valmiit
+  - Socket.IO
+    - [App.js](JavaScript/Socket/App.js.md)
+    - [chat-server.js](JavaScript/Socket/chat-server.js.md)
+    - [ChatNamespace.js](JavaScript/Socket/ChatNamespace.js.md)
+    - [ChatRoom.js](JavaScript/Socket/ChatRoom.js.md)
+    - [namespace-server.js](JavaScript/Socket/namespace-server.js.md)
+    - [Socket.IO Chat -esimerkki](JavaScript/Socket/notes.md)
+    - [socket_io](JavaScript/Socket/socket_io.md)
+  - Valmiit funktiot
     - [password.js](JavaScript/valmiit/password.js.md)
-    - [uploanFunc.js](JavaScript/valmiit/uploanFunc.js.md)
-- MFK kaavat
+    - [uploadFunc.js](JavaScript/valmiit/uploadFunc.js.md)
+- [MFK-kaavat](MFK%20kaavat/_index.md)
   - Fysiikka
     - [Fysiikka](MFK%20kaavat/Fysiikka/kaavat.md)
   - Kemia
     - [Kemia](MFK%20kaavat/Kemia/kaavat.md)
   - Matematiikka
     - [Matematiikka](MFK%20kaavat/Matematiikka/kaavat.md)
-- Python
-  - frameworks
-    - FastApi
+- [Python](Python/_index.md)
+  - Frameworkit
+    - FastAPI
       - [basic_routes.py](Python/frameworks/FastApi/basic_routes.py.md)
       - [fastapi](Python/frameworks/FastApi/fastapi.md)
       - [FastAPI Esimerkkisovellus](Python/frameworks/FastApi/README.md)
@@ -145,7 +143,7 @@
       - [main.py](Python/frameworks/FastApi/main.py.md)
       - [test_main.py](Python/frameworks/FastApi/test_main.py.md)
       - [user.py](Python/frameworks/FastApi/user.py.md)
-  - perusteet
+  - Perusteet
     - [async_await.py](Python/perusteet/async_await.py.md)
     - [dict_basics.py](Python/perusteet/dict_basics.py.md)
     - [error_handling.py](Python/perusteet/error_handling.py.md)
@@ -157,21 +155,21 @@
     - [number_examples.py](Python/perusteet/number_examples.py.md)
     - [string_methods.py](Python/perusteet/string_methods.py.md)
     - [user_input.py](Python/perusteet/user_input.py.md)
-  - projects
+  - Projektit
     - [barcode.py](Python/projects/barcode.py.md)
     - [hangman.py](Python/projects/hangman.py.md)
     - [ip_osoitteet.py](Python/projects/ip_osoitteet.py.md)
     - [jatkanshakki.py](Python/projects/jatkanshakki.py.md)
     - [mato.py](Python/projects/mato.py.md)
     - [real_squid_game.py](Python/projects/real_squid_game.py.md)
-    - [tictac.py](Python/projects/tictac.py.md)
-    - [tictac1.py](Python/projects/tictac1.py.md)
+    - [tictac_kaksinpeli.py](Python/projects/tictac_kaksinpeli.py.md)
+    - [tictac_vs_kone.py](Python/projects/tictac_vs_kone.py.md)
   - [hello_world.py](Python/hello_world.py.md)
-- SQL
+- [SQL](SQL/_index.md)
   - [join](SQL/join.md)
   - [komennot](SQL/komennot.md)
-- Vinkit
-  - AI-ML
+- [Vinkit](Vinkit/_index.md)
+  - AI & koneoppiminen
     - [$0 AI Architecture Stack 2026 (versio 2)](Vinkit/AI-ML/0-ai-arkkitehtuuripino-2026.md)
     - [100 Claude Tips](Vinkit/AI-ML/100-claude-tips.md)
     - [ERP-järjestelmä rakennettuna Claude-tekoälyllä](Vinkit/AI-ML/erp-jarjestelma-claude-tekoalylla.md)
@@ -186,10 +184,10 @@
     - [Power BI pähkinänkuoressa](Vinkit/AI-ML/power-bi-yhteenveto.md)
     - [Tilastotieteen kaavat](Vinkit/AI-ML/tilastotieteen-kaavat.md)
     - [Top 10 avoimen lähdekoodin kirjastoa LLM-mallien hienosäätöön paikallisesti](Vinkit/AI-ML/top-10-avoimen-lahdekoodin-kirjastoa-llm-hienosaatoon.md)
-  - Backend-API
+  - Backend & API
     - [API-tyyppien vertailu (REST, GraphQL, SOAP, WebSocket ym.)](Vinkit/Backend-API/api-tyyppien-vertailu.md)
-    - [Cookies vs JWT -vertailu](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
-    - [Cookies vs JWT -vertailu (toinen versio)](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
+    - [Cookies vs JWT: autentikaatiokulut](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
+    - [Cookies vs JWT: turvallisuusvertailutaulukko](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
     - [Cookies vs LocalStorage vs SessionStorage](Vinkit/Backend-API/cookies-vs-localstorage-vs-sessionstorage.md)
     - [Express.js-huijauslappu](Vinkit/Backend-API/expressjs-huijauslappu.md)
     - [JWT vs OAuth 2.0 -autentikaatio](Vinkit/Backend-API/jwt-vs-oauth-autentikaatio.md)
@@ -212,22 +210,20 @@
     - [Spring Boot -sovelluksen rakennekaavio](Vinkit/Backend-API/spring-boot-sovelluksen-rakenne.md)
     - [Supabase-tietokantaclientin yhdistäminen Next.js-sovellukseen](Vinkit/Backend-API/supabase-tietokantaclientin-yhdistaminen-nextjs-sovellukseen.md)
     - [Tietokantaintegraatio Next.js:ssä (Prisma, PostgreSQL)](Vinkit/Backend-API/tietokantaintegraatio-nextjs-prisma-postgresql.md)
-  - DevOps
+  - DevOps & työkalut
     - [25 VS Code -laajennusta jokaiselle kehittäjälle](Vinkit/DevOps/25-vs-code-laajennusta-jokaiselle-kehittajalle.md)
     - [7 Git-komentoa -huijauslappu](Vinkit/DevOps/7-git-komentoa-huijauslappu.md)
     - [Bash-skriptauksen perusteet](Vinkit/DevOps/bash-skriptauksen-perusteet.md)
     - [cat ja nano — Linux-komentojen cheat sheet](Vinkit/DevOps/cat-ja-nano-linux-komentojen-cheat-sheet.md)
     - [CI/CD ja automaatio -projektilista](Vinkit/DevOps/cicd-ja-automaatio-projektilista.md)
     - [DevSecOps ja tietoturva-automaatio -projektilista](Vinkit/DevOps/devsecops-ja-tietoturva-automaatio-projektilista.md)
-    - [Frontend-kehittäjän roadmap 2026](Vinkit/DevOps/frontend-kehittajan-roadmap-2026.md)
     - [Ilmaiset full-stack hosting-alustat](Vinkit/DevOps/ilmaiset-full-stack-hosting-alustat.md)
     - [Ilmaiset hosting-alustat frontendille](Vinkit/DevOps/ilmaiset-hosting-alustat-frontendille.md)
     - [Ilmaiset hosting-alustat moderneja sovelluksia varten](Vinkit/DevOps/ilmaiset-moderneja-sovelluksia-varten.md)
     - [Ilmaiset staattisten sivustojen hosting-alustat](Vinkit/DevOps/ilmaiset-staattisten-sivustojen-hosting-alustat.md)
     - [Koodaus-, esikatselu- ja julkaisualustat](Vinkit/DevOps/koodaus-esikatselu-julkaisualustat.md)
-    - [Tulevaisuuden tech-urat](Vinkit/DevOps/tulevaisuuden-tech-urat.md)
     - [VS Code -laajennukset kehittäjille](Vinkit/DevOps/vs-code-laajennukset-kehittajille.md)
-  - Html-CSS
+  - HTML & CSS
     - [CSS-huijauslappu 2026](Vinkit/Html-CSS/css-huijauslappu-2026.md)
     - [HTML5:n img-elementti (40 päivän HTML-sarja, päivä 9)](Vinkit/Html-CSS/html5-img-elementti.md)
     - [HTML5:n semanttinen rakenne](Vinkit/Html-CSS/html5-semanttinen-rakenne.md)
@@ -238,17 +234,7 @@
     - [Responsiivisen suunnittelun pikaopas](Vinkit/Html-CSS/responsiivisen-suunnittelun-pikaopas.md)
     - [Web-suorituskyvyn optimointi (Core Web Vitals)](Vinkit/Html-CSS/web-suorituskyvyn-optimointi.md)
     - [Yleisimmät verkkosivujen layout-rakenteet](Vinkit/Html-CSS/yleisimmat-verkkosivujen-layout-rakenteet.md)
-  - Jarjestelmasuunnittelu
-    - [Dokumenttien skannausjärjestelmän arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/dokumenttien-skannausjarjestelman-arkkitehtuuri.md)
-    - [Järjestelmäsuunnittelu: miten WhatsApp toimii](Vinkit/Jarjestelmasuunnittelu/jarjestelmasuunnittelu-whatsapp.md)
-    - [Kuinka selain renderoi sivun (DNS:stä pikseleihin)](Vinkit/Jarjestelmasuunnittelu/miten-selain-renderoi-sivun.md)
-    - [Kulunseurantasovelluksen arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/kulunseurantasovelluksen-arkkitehtuuri.md)
-    - [Micro Frontend -arkkitehtuuri](Vinkit/Jarjestelmasuunnittelu/micro-frontend-arkkitehtuuri.md)
-    - [Miten WebSocket toimii](Vinkit/Jarjestelmasuunnittelu/miten-websocket-toimii.md)
-    - [SaaS-tilaussovelluksen arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/saas-tilaussovelluksen-arkkitehtuuri.md)
-    - [Server-side vs client-side renderointi](Vinkit/Jarjestelmasuunnittelu/server-side-vs-client-side-renderointi.md)
-    - [Skaalautuva frontend-arkkitehtuuri](Vinkit/Jarjestelmasuunnittelu/skaalautuva-frontend-arkkitehtuuri.md)
-  - JavaScript-React
+  - JavaScript & React
     - [Axios API-pyyntöihin Reactissa](Vinkit/JavaScript-React/axios-api-pyyntoihin-reactissa.md)
     - [CRUD-operaatiot Reactissa (useState-esimerkki)](Vinkit/JavaScript-React/crud-operaatiot-reactissa.md)
     - [CSV-vienti Reactissa (react-csv)](Vinkit/JavaScript-React/csv-vienti-reactissa.md)
@@ -262,8 +248,8 @@
     - [JavaScriptin hiiritapahtumat (click, hover, drag)](Vinkit/JavaScript-React/javascriptin-hiiritapahtumat.md)
     - [Karttojen toteutus Reactissa (react-leaflet)](Vinkit/JavaScript-React/karttojen-toteutus-react-leaflet.md)
     - [Navigointi Link-komponentilla (React Router)](Vinkit/JavaScript-React/navigointi-link-komponentilla.md)
-    - [Next.js Middleware -opas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
-    - [Next.js Middleware -opas (toinen versio)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+    - [Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+    - [Next.js Middleware: pikaopas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
     - [Progressive Web Apps (service worker, manifest)](Vinkit/JavaScript-React/progressive-web-apps.md)
     - [QR-koodien generointi Reactissa (qrcode.react)](Vinkit/JavaScript-React/qr-koodien-generointi-reactissa.md)
     - [React Context API -perusteet](Vinkit/JavaScript-React/react-context-api-perusteet.md)
@@ -282,6 +268,16 @@
     - [useMemo vs useCallback -vertailu](Vinkit/JavaScript-React/usememo-vs-usecallback.md)
     - [Valuuttamuunnin HTML/CSS/JS-projektina](Vinkit/JavaScript-React/valuuttamuunnin-html-css-js.md)
     - [Viivakoodin generointi Reactissa (react-barcode)](Vinkit/JavaScript-React/viivakoodin-generointi-react-barcode.md)
+  - Järjestelmäsuunnittelu
+    - [Dokumenttien skannausjärjestelmän arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/dokumenttien-skannausjarjestelman-arkkitehtuuri.md)
+    - [Järjestelmäsuunnittelu: miten WhatsApp toimii](Vinkit/Jarjestelmasuunnittelu/jarjestelmasuunnittelu-whatsapp.md)
+    - [Kuinka selain renderoi sivun (DNS:stä pikseleihin)](Vinkit/Jarjestelmasuunnittelu/miten-selain-renderoi-sivun.md)
+    - [Kulunseurantasovelluksen arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/kulunseurantasovelluksen-arkkitehtuuri.md)
+    - [Micro Frontend -arkkitehtuuri](Vinkit/Jarjestelmasuunnittelu/micro-frontend-arkkitehtuuri.md)
+    - [Miten WebSocket toimii](Vinkit/Jarjestelmasuunnittelu/miten-websocket-toimii.md)
+    - [SaaS-tilaussovelluksen arkkitehtuuri ja tietokantasuunnittelu](Vinkit/Jarjestelmasuunnittelu/saas-tilaussovelluksen-arkkitehtuuri.md)
+    - [Server-side vs client-side renderointi](Vinkit/Jarjestelmasuunnittelu/server-side-vs-client-side-renderointi.md)
+    - [Skaalautuva frontend-arkkitehtuuri](Vinkit/Jarjestelmasuunnittelu/skaalautuva-frontend-arkkitehtuuri.md)
   - Projekti-ideat
     - [15 CSS-projekti-ideaa](Vinkit/Projekti-ideat/15-css-projekti-ideaa.md)
     - [30 päivän React-projektihaaste](Vinkit/Projekti-ideat/30-paivan-react-projektihaaste.md)
@@ -315,7 +311,6 @@
     - [Lisää koneoppimisprojekteja (ennustemallit, sentimenttianalyysi)](Vinkit/Projekti-ideat/lisaa-ml-projekteja-ennustemallit-sentimenttianalyysi.md)
     - [Lisää MERN-projekti-ideoita](Vinkit/Projekti-ideat/lisaa-mern-projekti-ideoita.md)
     - [MERN-pino -projekti-ideoita (advanced)](Vinkit/Projekti-ideat/mern-pino-projekti-ideoita-advanced.md)
-    - [Miksi useimmat kehittäjät eivät koskaan tule työmarkkinakelpoisiksi](Vinkit/Projekti-ideat/mainos-100-ohjelmointiprojektille.md)
     - [ML-projektin kansiorakennekaavio](Vinkit/Projekti-ideat/ml-projektin-kansiorakenne.md)
     - [Node.js-projektin kansiorakenne (frontend/backend-jako)](Vinkit/Projekti-ideat/nodejs-projektin-kansiorakenne.md)
     - [Ohjelmistokehitysprojekti-ideoita (web, mobiili, backend)](Vinkit/Projekti-ideat/ohjelmistokehitysprojekti-ideoita.md)
@@ -347,10 +342,13 @@
     - [Scikit-learn-huijauslappu: mallin luonti, arviointi, viritys](Vinkit/Python/scikit-learn-huijauslappu-malli-arviointi-viritys.md)
     - [Selenium ja Scrapy -huijauslappu](Vinkit/Python/selenium-ja-scrapy-huijauslappu.md)
     - [Web scraping -huijauslappu (HTML, BeautifulSoup, XPath)](Vinkit/Python/web-scraping-huijauslappu-html-beautifulsoup-xpath.md)
-  - Tietoturva-Verkot
+  - Tietoturva & verkot
     - [15 verkkotekniikan peruskäsitettä](Vinkit/Tietoturva-Verkot/15-verkkotekniikan-peruskasitetta.md)
     - [Subnet mask -selitys (CCNA-muistiinpanot)](Vinkit/Tietoturva-Verkot/subnet-mask-selitys.md)
-  - UX-Suunnittelu
+  - Ura & oppiminen
+    - [Frontend-kehittäjän roadmap 2026](Vinkit/Ura/frontend-kehittajan-roadmap-2026.md)
+    - [Tulevaisuuden tech-urat](Vinkit/Ura/tulevaisuuden-tech-urat.md)
+  - UX-suunnittelu
     - [Anatomy of a Portfolio Homepage – portfolio-etusivun jäsennys](Vinkit/UX-Suunnittelu/portfolio-etusivun-anatomia.md)
     - [Home Page vs Landing Page -vertailu](Vinkit/UX-Suunnittelu/home-page-vs-landing-page.md)
     - [Mikä tekee dashboardista hyvän?](Vinkit/UX-Suunnittelu/mika-tekee-dashboardista-hyvan.md)

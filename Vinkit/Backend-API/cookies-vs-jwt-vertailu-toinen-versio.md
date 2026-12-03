@@ -1,6 +1,6 @@
 <!-- tags: vinkit, backend-api -->
 
-# Cookies vs JWT -vertailu (toinen versio)
+# Cookies vs JWT: turvallisuusvertailutaulukko
 
 > Lähde: ulkoinen materiaali (tallennettu sosiaalisesta mediasta), ei sivuston omaa sisältöä.
 

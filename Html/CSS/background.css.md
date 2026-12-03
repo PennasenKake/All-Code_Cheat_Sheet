@@ -1,8 +1,8 @@
 <!-- tags: css, html -->
 
-# backround.css
+# background.css
 
-[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Html/CSS/backround.css)
+[Näytä alkuperäinen tiedosto GitHubissa](https://github.com/PennasenKake/All-Code_Cheat_Sheet/blob/main/Html/CSS/background.css)
 
 ```css
 /* css/background.css */

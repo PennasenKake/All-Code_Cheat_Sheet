@@ -32,8 +32,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## backend-api
 
 - [API-tyyppien vertailu (REST, GraphQL, SOAP, WebSocket ym.)](Vinkit/Backend-API/api-tyyppien-vertailu.md)
-- [Cookies vs JWT -vertailu](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
-- [Cookies vs JWT -vertailu (toinen versio)](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
+- [Cookies vs JWT: autentikaatiokulut](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
+- [Cookies vs JWT: turvallisuusvertailutaulukko](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
 - [Cookies vs LocalStorage vs SessionStorage](Vinkit/Backend-API/cookies-vs-localstorage-vs-sessionstorage.md)
 - [Express.js-huijauslappu](Vinkit/Backend-API/expressjs-huijauslappu.md)
 - [JWT vs OAuth 2.0 -autentikaatio](Vinkit/Backend-API/jwt-vs-oauth-autentikaatio.md)
@@ -69,7 +69,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [animations.css](Html/CSS/animations.css.md)
 - [asettelut.css](Html/CSS/asettelut.css.md)
-- [backround.css](Html/CSS/backround.css.md)
+- [background.css](Html/CSS/background.css.md)
 - [border.css](Html/CSS/border.css.md)
 - [code-style.css](Html/CSS/esimerkkej%C3%A4/esim1/code-style.css.md)
 - [flexmenu.css](Html/CSS/esimerkkej%C3%A4/esim2%20resp/flexmenu.css.md)
@@ -82,7 +82,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [index-grid.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-grid.html.md)
 - [index-image.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-image.html.md)
 - [index.html](Html/CSS/esimerkkej%C3%A4/esim1/index.html.md)
-- [kuva.jpg](Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md)
 - [rtl-text.css](Html/CSS/esimerkkej%C3%A4/esim1/rtl-text.css.md)
 - [sarakkeet.css](Html/CSS/sarakkeet.css.md)
 - [style.css](Html/projektit/Ajastin/style.css.md)
@@ -100,13 +99,11 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Bash-skriptauksen perusteet](Vinkit/DevOps/bash-skriptauksen-perusteet.md)
 - [CI/CD ja automaatio -projektilista](Vinkit/DevOps/cicd-ja-automaatio-projektilista.md)
 - [DevSecOps ja tietoturva-automaatio -projektilista](Vinkit/DevOps/devsecops-ja-tietoturva-automaatio-projektilista.md)
-- [Frontend-kehittäjän roadmap 2026](Vinkit/DevOps/frontend-kehittajan-roadmap-2026.md)
 - [Ilmaiset full-stack hosting-alustat](Vinkit/DevOps/ilmaiset-full-stack-hosting-alustat.md)
 - [Ilmaiset hosting-alustat frontendille](Vinkit/DevOps/ilmaiset-hosting-alustat-frontendille.md)
 - [Ilmaiset hosting-alustat moderneja sovelluksia varten](Vinkit/DevOps/ilmaiset-moderneja-sovelluksia-varten.md)
 - [Ilmaiset staattisten sivustojen hosting-alustat](Vinkit/DevOps/ilmaiset-staattisten-sivustojen-hosting-alustat.md)
 - [Koodaus-, esikatselu- ja julkaisualustat](Vinkit/DevOps/koodaus-esikatselu-julkaisualustat.md)
-- [Tulevaisuuden tech-urat](Vinkit/DevOps/tulevaisuuden-tech-urat.md)
 - [VS Code -laajennukset kehittäjille](Vinkit/DevOps/vs-code-laajennukset-kehittajille.md)
 - [cat ja nano — Linux-komentojen cheat sheet](Vinkit/DevOps/cat-ja-nano-linux-komentojen-cheat-sheet.md)
 
@@ -133,7 +130,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [index-flexmenu.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-flexmenu.html.md)
 - [index-grid.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-grid.html.md)
 - [index-image.html](Html/CSS/esimerkkej%C3%A4/esim2%20resp/index-image.html.md)
-- [kuva.jpg](Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md)
 
 ## excel
 
@@ -217,7 +213,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [animations.css](Html/CSS/animations.css.md)
 - [appointment-form.html](Html/Esimerkit/formsit/appointment-form.html.md)
 - [asettelut.css](Html/CSS/asettelut.css.md)
-- [backround.css](Html/CSS/backround.css.md)
+- [background.css](Html/CSS/background.css.md)
 - [basic.html](Html/Esimerkit/basic.html.md)
 - [border.css](Html/CSS/border.css.md)
 - [code-style.css](Html/CSS/esimerkkej%C3%A4/esim1/code-style.css.md)
@@ -238,8 +234,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [index.html](Html/CSS/esimerkkej%C3%A4/esim1/index.html.md)
 - [index.html](Html/Esimerkit/formsit/index.html.md)
 - [index.html](Html/projektit/Ajastin/index.html.md)
-- [kuva.jpg](Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md)
-- [kuva.jpg](Html/Esimerkit/kuva.jpg.md)
 - [layouts](Html/Layoutit/layouts.md)
 - [loginForm.html](Html/projektit/loginform/loginForm.html.md)
 - [main.js](Html/projektit/Ajastin/main.js.md)
@@ -337,8 +331,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [error_handling.js](JavaScript/perusteet/error_handling.js.md)
 - [events.js](JavaScript/perusteet/events.js.md)
 - [functions.js](JavaScript/perusteet/functions.js.md)
-- [helloWorld.js](JavaScript/perusteet/helloWorld.js.md)
 - [hello_world.js](JavaScript/perusteet/hello_world.js.md)
+- [js_perussyntaksi.js](JavaScript/perusteet/js_perussyntaksi.js.md)
 - [json_examples.js](JavaScript/perusteet/json_examples.js.md)
 - [loops_and_conditions.js](JavaScript/perusteet/loops_and_conditions.js.md)
 - [main.js](Html/projektit/Ajastin/main.js.md)
@@ -351,7 +345,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [socket_io](JavaScript/Socket/socket_io.md)
 - [string_methods.js](JavaScript/perusteet/string_methods.js.md)
 - [template_literals.js](JavaScript/perusteet/template_literals.js.md)
-- [uploanFunc.js](JavaScript/valmiit/uploanFunc.js.md)
+- [uploadFunc.js](JavaScript/valmiit/uploadFunc.js.md)
 - [variables_and_types.js](JavaScript/perusteet/variables_and_types.js.md)
 
 ## javascript-react
@@ -369,8 +363,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [JavaScriptin hiiritapahtumat (click, hover, drag)](Vinkit/JavaScript-React/javascriptin-hiiritapahtumat.md)
 - [Karttojen toteutus Reactissa (react-leaflet)](Vinkit/JavaScript-React/karttojen-toteutus-react-leaflet.md)
 - [Navigointi Link-komponentilla (React Router)](Vinkit/JavaScript-React/navigointi-link-komponentilla.md)
-- [Next.js Middleware -opas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
-- [Next.js Middleware -opas (toinen versio)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+- [Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+- [Next.js Middleware: pikaopas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
 - [Progressive Web Apps (service worker, manifest)](Vinkit/JavaScript-React/progressive-web-apps.md)
 - [QR-koodien generointi Reactissa (qrcode.react)](Vinkit/JavaScript-React/qr-koodien-generointi-reactissa.md)
 - [React Context API -perusteet](Vinkit/JavaScript-React/react-context-api-perusteet.md)
@@ -401,11 +395,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## komennot
 
 - [komennot](SQL/komennot.md)
-
-## kuva
-
-- [kuva.jpg](Html/CSS/esimerkkej%C3%A4/esim2%20resp/kuva.jpg.md)
-- [kuva.jpg](Html/Esimerkit/kuva.jpg.md)
 
 ## layoutit
 
@@ -470,7 +459,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Lisää koneoppimisprojekteja (ennustemallit, sentimenttianalyysi)](Vinkit/Projekti-ideat/lisaa-ml-projekteja-ennustemallit-sentimenttianalyysi.md)
 - [MERN-pino -projekti-ideoita (advanced)](Vinkit/Projekti-ideat/mern-pino-projekti-ideoita-advanced.md)
 - [ML-projektin kansiorakennekaavio](Vinkit/Projekti-ideat/ml-projektin-kansiorakenne.md)
-- [Miksi useimmat kehittäjät eivät koskaan tule työmarkkinakelpoisiksi](Vinkit/Projekti-ideat/mainos-100-ohjelmointiprojektille.md)
 - [Node.js-projektin kansiorakenne (frontend/backend-jako)](Vinkit/Projekti-ideat/nodejs-projektin-kansiorakenne.md)
 - [Ohjelmistokehitysprojekti-ideoita (web, mobiili, backend)](Vinkit/Projekti-ideat/ohjelmistokehitysprojekti-ideoita.md)
 - [Osakekurssiennustus- ja tunnistusprojekteja](Vinkit/Projekti-ideat/osakekurssiennustus-ja-tunnistusprojekteja.md)
@@ -528,8 +516,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [real_squid_game.py](Python/projects/real_squid_game.py.md)
 - [string_methods.py](Python/perusteet/string_methods.py.md)
 - [test_main.py](Python/frameworks/FastApi/test_main.py.md)
-- [tictac.py](Python/projects/tictac.py.md)
-- [tictac1.py](Python/projects/tictac1.py.md)
+- [tictac_kaksinpeli.py](Python/projects/tictac_kaksinpeli.py.md)
+- [tictac_vs_kone.py](Python/projects/tictac_vs_kone.py.md)
 - [user.py](Python/frameworks/FastApi/user.py.md)
 - [user_input.py](Python/perusteet/user_input.py.md)
 
@@ -583,6 +571,11 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [15 verkkotekniikan peruskäsitettä](Vinkit/Tietoturva-Verkot/15-verkkotekniikan-peruskasitetta.md)
 - [Subnet mask -selitys (CCNA-muistiinpanot)](Vinkit/Tietoturva-Verkot/subnet-mask-selitys.md)
 
+## ura
+
+- [Frontend-kehittäjän roadmap 2026](Vinkit/Ura/frontend-kehittajan-roadmap-2026.md)
+- [Tulevaisuuden tech-urat](Vinkit/Ura/tulevaisuuden-tech-urat.md)
+
 ## ux-suunnittelu
 
 - [Anatomy of a Portfolio Homepage – portfolio-etusivun jäsennys](Vinkit/UX-Suunnittelu/portfolio-etusivun-anatomia.md)
@@ -595,7 +588,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## valmiit
 
 - [password.js](JavaScript/valmiit/password.js.md)
-- [uploanFunc.js](JavaScript/valmiit/uploanFunc.js.md)
+- [uploadFunc.js](JavaScript/valmiit/uploadFunc.js.md)
 
 ## vinkit
 
@@ -619,8 +612,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [CRUD-operaatiot Reactissa (useState-esimerkki)](Vinkit/JavaScript-React/crud-operaatiot-reactissa.md)
 - [CSS-huijauslappu 2026](Vinkit/Html-CSS/css-huijauslappu-2026.md)
 - [CSV-vienti Reactissa (react-csv)](Vinkit/JavaScript-React/csv-vienti-reactissa.md)
-- [Cookies vs JWT -vertailu](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
-- [Cookies vs JWT -vertailu (toinen versio)](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
+- [Cookies vs JWT: autentikaatiokulut](Vinkit/Backend-API/cookies-vs-jwt-vertailu.md)
+- [Cookies vs JWT: turvallisuusvertailutaulukko](Vinkit/Backend-API/cookies-vs-jwt-vertailu-toinen-versio.md)
 - [Cookies vs LocalStorage vs SessionStorage](Vinkit/Backend-API/cookies-vs-localstorage-vs-sessionstorage.md)
 - [Data Viz -huijauslappu (Matplotlib/Seaborn)](Vinkit/Python/dataviz-huijauslappu-matplotlib-seaborn.md)
 - [Data science -projekti-ideoita](Vinkit/Projekti-ideat/data-science-projekti-ideoita.md)
@@ -645,7 +638,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Fetch API:n perusteet (JS-sarja, päivä 29)](Vinkit/JavaScript-React/fetch-api-perusteet.md)
 - [Firebase-autentikointi Reactissa](Vinkit/JavaScript-React/firebase-autentikointi-reactissa.md)
 - [Frontend- ja Backend-kehittäjän kansiorakenne](Vinkit/Projekti-ideat/frontend-ja-backend-kansiorakenne.md)
-- [Frontend-kehittäjän roadmap 2026](Vinkit/DevOps/frontend-kehittajan-roadmap-2026.md)
+- [Frontend-kehittäjän roadmap 2026](Vinkit/Ura/frontend-kehittajan-roadmap-2026.md)
 - [HTML/CSS/JS-aloittelijaprojektit](Vinkit/Projekti-ideat/html-css-js-aloittelijaprojektit.md)
 - [HTML5:n img-elementti (40 päivän HTML-sarja, päivä 9)](Vinkit/Html-CSS/html5-img-elementti.md)
 - [HTML5:n semanttinen rakenne](Vinkit/Html-CSS/html5-semanttinen-rakenne.md)
@@ -690,7 +683,6 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Margin vs padding CSS-box-mallissa](Vinkit/Html-CSS/margin-vs-padding-css-box-malli.md)
 - [Micro Frontend -arkkitehtuuri](Vinkit/Jarjestelmasuunnittelu/micro-frontend-arkkitehtuuri.md)
 - [Miksi tietokantakyselyt hidastuvat](Vinkit/Backend-API/miksi-tietokantakyselyt-hidastuvat.md)
-- [Miksi useimmat kehittäjät eivät koskaan tule työmarkkinakelpoisiksi](Vinkit/Projekti-ideat/mainos-100-ohjelmointiprojektille.md)
 - [Mikä tekee dashboardista hyvän?](Vinkit/UX-Suunnittelu/mika-tekee-dashboardista-hyvan.md)
 - [Miten WebSocket toimii](Vinkit/Jarjestelmasuunnittelu/miten-websocket-toimii.md)
 - [Miten rakennat AI-agentin](Vinkit/AI-ML/how-to-build-an-ai-agent.md)
@@ -699,8 +691,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Multi-agentti-AI-järjestelmän arkkitehtuurikaavio](Vinkit/AI-ML/multi-agentti-ai-arkkitehtuuri.md)
 - [Navigointi Link-komponentilla (React Router)](Vinkit/JavaScript-React/navigointi-link-komponentilla.md)
 - [Next.js + backend -aloittelijaprojektit](Vinkit/Backend-API/nextjs-backend-aloittelijaprojektit.md)
-- [Next.js Middleware -opas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
-- [Next.js Middleware -opas (toinen versio)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+- [Next.js Middleware: laaja opas (auth, RBAC, i18n, rate limiting)](Vinkit/JavaScript-React/nextjs-middleware-opas-versio-2.md)
+- [Next.js Middleware: pikaopas](Vinkit/JavaScript-React/nextjs-middleware-opas.md)
 - [No-code vs. vibe coding -vertailutaulukko](Vinkit/AI-ML/no-code-vs-vibe-coding-vertailutaulukko.md)
 - [Node.js CRUD-operaatiot Expressilla](Vinkit/Backend-API/nodejs-crud-operaatiot-expressilla.md)
 - [Node.js-projektin kansiorakenne (frontend/backend-jako)](Vinkit/Projekti-ideat/nodejs-projektin-kansiorakenne.md)
@@ -764,7 +756,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Tietorakenne- ja algoritmi (DSA) -projektilista](Vinkit/Projekti-ideat/tietorakenne-algoritmi-dsa-projektilista.md)
 - [Tilastotieteen kaavat](Vinkit/AI-ML/tilastotieteen-kaavat.md)
 - [Top 10 avoimen lähdekoodin kirjastoa LLM-mallien hienosäätöön paikallisesti](Vinkit/AI-ML/top-10-avoimen-lahdekoodin-kirjastoa-llm-hienosaatoon.md)
-- [Tulevaisuuden tech-urat](Vinkit/DevOps/tulevaisuuden-tech-urat.md)
+- [Tulevaisuuden tech-urat](Vinkit/Ura/tulevaisuuden-tech-urat.md)
 - [UX-suunnittelun do's ja don'ts](Vinkit/UX-Suunnittelu/ux-suunnittelun-dot-ja-dont.md)
 - [VS Code -laajennukset kehittäjille](Vinkit/DevOps/vs-code-laajennukset-kehittajille.md)
 - [Valuuttamuunnin HTML/CSS/JS-projektina](Vinkit/JavaScript-React/valuuttamuunnin-html-css-js.md)
