@@ -194,6 +194,16 @@ Laaja koodi-cheat sheet -kirjasto usealle eri kielelle ja työkalulle, selityksi
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
 - [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
 
+### Palvelimet
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
 ### Python
 
 - [hello_world.py](Python/hello_world.py.md)
@@ -241,6 +251,24 @@ Laaja koodi-cheat sheet -kirjasto usealle eri kielelle ja työkalulle, selityksi
 
 - [join](SQL/join.md)
 - [komennot](SQL/komennot.md)
+
+### Tietoturva
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
+
+### Verkot
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+- [IPv6-perusteet](Verkot/ipv6-perusteet.md)
+- [OSI- ja TCP/IP-malli](Verkot/osi-ja-tcp-ip-malli.md)
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
 
 ### Vinkit
 
