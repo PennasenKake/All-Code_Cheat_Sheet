@@ -150,6 +150,60 @@
     "group": "Työkalut & kaavat"
   },
   {
+    "name": "Palvelimet",
+    "display": "Palvelimet",
+    "badge": "Sv",
+    "color": "#64748b",
+    "count": 7,
+    "href": "#/Palvelimet/_index",
+    "first_href": "#/Palvelimet/docker-compose-palvelimella.md",
+    "example": "Palvelimet/docker-compose-palvelimella.md",
+    "example_title": "Docker Compose palvelimella",
+    "preview": [
+      "Docker Compose palvelimella",
+      "Linux: käyttäjät, ryhmät ja oikeudet",
+      "Linux: paketit, palvelut ja verkko",
+      "Nginx-verkkopalvelin"
+    ],
+    "group": "Infra & tietoturva"
+  },
+  {
+    "name": "Tietoturva",
+    "display": "Tietoturva",
+    "badge": "Ts",
+    "color": "#ef4444",
+    "count": 5,
+    "href": "#/Tietoturva/_index",
+    "first_href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md",
+    "example": "Tietoturva/autentikointi-ja-paasynhallinta.md",
+    "example_title": "Autentikointi, pääsynhallinta ja salaus",
+    "preview": [
+      "Autentikointi, pääsynhallinta ja salaus",
+      "Hyökkäykset ja haittaohjelmat",
+      "Palomuurit, IDS/IPS ja VPN",
+      "Tietoturvan peruskäsitteet ja riskienhallinta"
+    ],
+    "group": "Infra & tietoturva"
+  },
+  {
+    "name": "Verkot",
+    "display": "Verkot",
+    "badge": "IP",
+    "color": "#14b8a6",
+    "count": 7,
+    "href": "#/Verkot/_index",
+    "first_href": "#/Verkot/cisco-ios-komennot.md",
+    "example": "Verkot/cisco-ios-komennot.md",
+    "example_title": "Cisco IOS -komennot",
+    "preview": [
+      "Cisco IOS -komennot",
+      "IPv4 ja aliverkotus",
+      "IPv6-perusteet",
+      "OSI- ja TCP/IP-malli"
+    ],
+    "group": "Infra & tietoturva"
+  },
+  {
     "name": "Vinkit",
     "display": "Vinkit",
     "badge": "Vi",

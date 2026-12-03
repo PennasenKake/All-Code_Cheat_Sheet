@@ -710,6 +710,235 @@
     ]
   },
   {
+    "tag": "python",
+    "count": 54,
+    "anchor": "#/tags?id=python",
+    "cats": [
+      "Python",
+      "Tietoturva",
+      "Verkot",
+      "Vinkit"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      },
+      {
+        "title": "Data Viz -huijauslappu (Matplotlib/Seaborn)",
+        "href": "#/Vinkit/Python/dataviz-huijauslappu-matplotlib-seaborn.md"
+      },
+      {
+        "title": "FastAPI Esimerkkisovellus",
+        "href": "#/Python/frameworks/FastApi/README.md"
+      },
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
+      },
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      },
+      {
+        "title": "Kasvontunnistus-AI Python-koodilla (OpenCV/Haar Cascade)",
+        "href": "#/Vinkit/Python/kasvontunnistus-ai-opencv-haar-cascade.md"
+      },
+      {
+        "title": "Mitä JSON on (Python-esimerkki)",
+        "href": "#/Vinkit/Python/mita-json-on-python-esimerkki.md"
+      },
+      {
+        "title": "NumPy-huijauslappu (taulukot, matematiikka, muokkaus)",
+        "href": "#/Vinkit/Python/numpy-huijauslappu.md"
+      },
+      {
+        "title": "Pandas-huijauslappu (rivien/sarakkeiden valinta, data wrangling)",
+        "href": "#/Vinkit/Python/pandas-huijauslappu-valinta-ja-wrangling.md"
+      },
+      {
+        "title": "Pandas-huijauslappu osa 2 (aggregointi, visualisointi, CSV-vienti)",
+        "href": "#/Vinkit/Python/pandas-huijauslappu-osa-2-aggregointi-visualisointi.md"
+      },
+      {
+        "title": "Python JSON: dictin muunto JSON-merkkijonoksi ja takaisin",
+        "href": "#/Vinkit/Python/json-dict-muunto-merkkijonoksi.md"
+      },
+      {
+        "title": "Python JSON: pretty print ja listan tallennus",
+        "href": "#/Vinkit/Python/json-pretty-print-ja-listan-tallennus.md"
+      },
+      {
+        "title": "Python JSON: tallennus ja luku tiedostosta",
+        "href": "#/Vinkit/Python/json-tallennus-ja-luku-tiedostosta.md"
+      },
+      {
+        "title": "Python JSON: tietyn arvon haku ja avainten lajittelu",
+        "href": "#/Vinkit/Python/json-arvon-haku-ja-avainten-lajittelu.md"
+      },
+      {
+        "title": "Python tkinter: mini-chatbotin GUI",
+        "href": "#/Vinkit/Python/tkinter-mini-chatbot-gui.md"
+      },
+      {
+        "title": "Python-huijauslappusarja: keskeiset data- ja automaatiokirjastot",
+        "href": "#/Vinkit/Python/python-huijauslappu-kirjastot-yleiskatsaus.md"
+      },
+      {
+        "title": "Python-kirjastojen käyttötarkoitukset",
+        "href": "#/Vinkit/Python/python-kirjaston-yhdistelmataulukko.md"
+      },
+      {
+        "title": "Python: PDF-todistuksen generointi (fpdf)",
+        "href": "#/Vinkit/Python/pdf-todistuksen-generointi-fpdf.md"
+      },
+      {
+        "title": "Python: PDF-vesileiman lisääminen (fpdf)",
+        "href": "#/Vinkit/Python/pdf-vesileima-fpdf.md"
+      },
+      {
+        "title": "QR-koodin generointi Pythonilla",
+        "href": "#/Vinkit/Python/qr-koodin-generointi-pythonilla.md"
+      },
+      {
+        "title": "Scikit-Learn-huijauslappu (esikäsittely, koulutus/testijako)",
+        "href": "#/Vinkit/Python/scikit-learn-huijauslappu-esikasittely-koulutus-testijako.md"
+      },
+      {
+        "title": "Scikit-learn-huijauslappu: mallin luonti, arviointi, viritys",
+        "href": "#/Vinkit/Python/scikit-learn-huijauslappu-malli-arviointi-viritys.md"
+      },
+      {
+        "title": "Selenium ja Scrapy -huijauslappu",
+        "href": "#/Vinkit/Python/selenium-ja-scrapy-huijauslappu.md"
+      },
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      },
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      },
+      {
+        "title": "Web scraping -huijauslappu (HTML, BeautifulSoup, XPath)",
+        "href": "#/Vinkit/Python/web-scraping-huijauslappu-html-beautifulsoup-xpath.md"
+      },
+      {
+        "title": "async_await.py",
+        "href": "#/Python/perusteet/async_await.py.md"
+      },
+      {
+        "title": "barcode.py",
+        "href": "#/Python/projects/barcode.py.md"
+      },
+      {
+        "title": "basic_routes.py",
+        "href": "#/Python/frameworks/FastApi/basic_routes.py.md"
+      },
+      {
+        "title": "dict_basics.py",
+        "href": "#/Python/perusteet/dict_basics.py.md"
+      },
+      {
+        "title": "error_handling.py",
+        "href": "#/Python/perusteet/error_handling.py.md"
+      },
+      {
+        "title": "fastapi",
+        "href": "#/Python/frameworks/FastApi/fastapi.md"
+      },
+      {
+        "title": "fastapi_esimerkit",
+        "href": "#/Python/frameworks/FastApi/fastapi_esimerkit.md"
+      },
+      {
+        "title": "file_handling.py",
+        "href": "#/Python/perusteet/file_handling.py.md"
+      },
+      {
+        "title": "functions.py",
+        "href": "#/Python/perusteet/functions.py.md"
+      },
+      {
+        "title": "hangman.py",
+        "href": "#/Python/projects/hangman.py.md"
+      },
+      {
+        "title": "hello_world.py",
+        "href": "#/Python/hello_world.py.md"
+      },
+      {
+        "title": "hello_world.py",
+        "href": "#/Python/perusteet/hello_world.py.md"
+      },
+      {
+        "title": "ip_osoitteet.py",
+        "href": "#/Python/projects/ip_osoitteet.py.md"
+      },
+      {
+        "title": "item.py",
+        "href": "#/Python/frameworks/FastApi/item.py.md"
+      },
+      {
+        "title": "item_routes.py",
+        "href": "#/Python/frameworks/FastApi/item_routes.py.md"
+      },
+      {
+        "title": "jatkanshakki.py",
+        "href": "#/Python/projects/jatkanshakki.py.md"
+      },
+      {
+        "title": "list_basics.py",
+        "href": "#/Python/perusteet/list_basics.py.md"
+      },
+      {
+        "title": "loops_and_conditions.py",
+        "href": "#/Python/perusteet/loops_and_conditions.py.md"
+      },
+      {
+        "title": "main.py",
+        "href": "#/Python/frameworks/FastApi/main.py.md"
+      },
+      {
+        "title": "mato.py",
+        "href": "#/Python/projects/mato.py.md"
+      },
+      {
+        "title": "number_examples.py",
+        "href": "#/Python/perusteet/number_examples.py.md"
+      },
+      {
+        "title": "real_squid_game.py",
+        "href": "#/Python/projects/real_squid_game.py.md"
+      },
+      {
+        "title": "string_methods.py",
+        "href": "#/Python/perusteet/string_methods.py.md"
+      },
+      {
+        "title": "test_main.py",
+        "href": "#/Python/frameworks/FastApi/test_main.py.md"
+      },
+      {
+        "title": "tictac_kaksinpeli.py",
+        "href": "#/Python/projects/tictac_kaksinpeli.py.md"
+      },
+      {
+        "title": "tictac_vs_kone.py",
+        "href": "#/Python/projects/tictac_vs_kone.py.md"
+      },
+      {
+        "title": "user.py",
+        "href": "#/Python/frameworks/FastApi/user.py.md"
+      },
+      {
+        "title": "user_input.py",
+        "href": "#/Python/perusteet/user_input.py.md"
+      }
+    ]
+  },
+  {
     "tag": "javascript",
     "count": 50,
     "anchor": "#/tags?id=javascript",
@@ -917,213 +1146,6 @@
       {
         "title": "variables_and_types.js",
         "href": "#/JavaScript/perusteet/variables_and_types.js.md"
-      }
-    ]
-  },
-  {
-    "tag": "python",
-    "count": 49,
-    "anchor": "#/tags?id=python",
-    "cats": [
-      "Python",
-      "Vinkit"
-    ],
-    "pages": [
-      {
-        "title": "Data Viz -huijauslappu (Matplotlib/Seaborn)",
-        "href": "#/Vinkit/Python/dataviz-huijauslappu-matplotlib-seaborn.md"
-      },
-      {
-        "title": "FastAPI Esimerkkisovellus",
-        "href": "#/Python/frameworks/FastApi/README.md"
-      },
-      {
-        "title": "Kasvontunnistus-AI Python-koodilla (OpenCV/Haar Cascade)",
-        "href": "#/Vinkit/Python/kasvontunnistus-ai-opencv-haar-cascade.md"
-      },
-      {
-        "title": "Mitä JSON on (Python-esimerkki)",
-        "href": "#/Vinkit/Python/mita-json-on-python-esimerkki.md"
-      },
-      {
-        "title": "NumPy-huijauslappu (taulukot, matematiikka, muokkaus)",
-        "href": "#/Vinkit/Python/numpy-huijauslappu.md"
-      },
-      {
-        "title": "Pandas-huijauslappu (rivien/sarakkeiden valinta, data wrangling)",
-        "href": "#/Vinkit/Python/pandas-huijauslappu-valinta-ja-wrangling.md"
-      },
-      {
-        "title": "Pandas-huijauslappu osa 2 (aggregointi, visualisointi, CSV-vienti)",
-        "href": "#/Vinkit/Python/pandas-huijauslappu-osa-2-aggregointi-visualisointi.md"
-      },
-      {
-        "title": "Python JSON: dictin muunto JSON-merkkijonoksi ja takaisin",
-        "href": "#/Vinkit/Python/json-dict-muunto-merkkijonoksi.md"
-      },
-      {
-        "title": "Python JSON: pretty print ja listan tallennus",
-        "href": "#/Vinkit/Python/json-pretty-print-ja-listan-tallennus.md"
-      },
-      {
-        "title": "Python JSON: tallennus ja luku tiedostosta",
-        "href": "#/Vinkit/Python/json-tallennus-ja-luku-tiedostosta.md"
-      },
-      {
-        "title": "Python JSON: tietyn arvon haku ja avainten lajittelu",
-        "href": "#/Vinkit/Python/json-arvon-haku-ja-avainten-lajittelu.md"
-      },
-      {
-        "title": "Python tkinter: mini-chatbotin GUI",
-        "href": "#/Vinkit/Python/tkinter-mini-chatbot-gui.md"
-      },
-      {
-        "title": "Python-huijauslappusarja: keskeiset data- ja automaatiokirjastot",
-        "href": "#/Vinkit/Python/python-huijauslappu-kirjastot-yleiskatsaus.md"
-      },
-      {
-        "title": "Python-kirjastojen käyttötarkoitukset",
-        "href": "#/Vinkit/Python/python-kirjaston-yhdistelmataulukko.md"
-      },
-      {
-        "title": "Python: PDF-todistuksen generointi (fpdf)",
-        "href": "#/Vinkit/Python/pdf-todistuksen-generointi-fpdf.md"
-      },
-      {
-        "title": "Python: PDF-vesileiman lisääminen (fpdf)",
-        "href": "#/Vinkit/Python/pdf-vesileima-fpdf.md"
-      },
-      {
-        "title": "QR-koodin generointi Pythonilla",
-        "href": "#/Vinkit/Python/qr-koodin-generointi-pythonilla.md"
-      },
-      {
-        "title": "Scikit-Learn-huijauslappu (esikäsittely, koulutus/testijako)",
-        "href": "#/Vinkit/Python/scikit-learn-huijauslappu-esikasittely-koulutus-testijako.md"
-      },
-      {
-        "title": "Scikit-learn-huijauslappu: mallin luonti, arviointi, viritys",
-        "href": "#/Vinkit/Python/scikit-learn-huijauslappu-malli-arviointi-viritys.md"
-      },
-      {
-        "title": "Selenium ja Scrapy -huijauslappu",
-        "href": "#/Vinkit/Python/selenium-ja-scrapy-huijauslappu.md"
-      },
-      {
-        "title": "Web scraping -huijauslappu (HTML, BeautifulSoup, XPath)",
-        "href": "#/Vinkit/Python/web-scraping-huijauslappu-html-beautifulsoup-xpath.md"
-      },
-      {
-        "title": "async_await.py",
-        "href": "#/Python/perusteet/async_await.py.md"
-      },
-      {
-        "title": "barcode.py",
-        "href": "#/Python/projects/barcode.py.md"
-      },
-      {
-        "title": "basic_routes.py",
-        "href": "#/Python/frameworks/FastApi/basic_routes.py.md"
-      },
-      {
-        "title": "dict_basics.py",
-        "href": "#/Python/perusteet/dict_basics.py.md"
-      },
-      {
-        "title": "error_handling.py",
-        "href": "#/Python/perusteet/error_handling.py.md"
-      },
-      {
-        "title": "fastapi",
-        "href": "#/Python/frameworks/FastApi/fastapi.md"
-      },
-      {
-        "title": "fastapi_esimerkit",
-        "href": "#/Python/frameworks/FastApi/fastapi_esimerkit.md"
-      },
-      {
-        "title": "file_handling.py",
-        "href": "#/Python/perusteet/file_handling.py.md"
-      },
-      {
-        "title": "functions.py",
-        "href": "#/Python/perusteet/functions.py.md"
-      },
-      {
-        "title": "hangman.py",
-        "href": "#/Python/projects/hangman.py.md"
-      },
-      {
-        "title": "hello_world.py",
-        "href": "#/Python/hello_world.py.md"
-      },
-      {
-        "title": "hello_world.py",
-        "href": "#/Python/perusteet/hello_world.py.md"
-      },
-      {
-        "title": "ip_osoitteet.py",
-        "href": "#/Python/projects/ip_osoitteet.py.md"
-      },
-      {
-        "title": "item.py",
-        "href": "#/Python/frameworks/FastApi/item.py.md"
-      },
-      {
-        "title": "item_routes.py",
-        "href": "#/Python/frameworks/FastApi/item_routes.py.md"
-      },
-      {
-        "title": "jatkanshakki.py",
-        "href": "#/Python/projects/jatkanshakki.py.md"
-      },
-      {
-        "title": "list_basics.py",
-        "href": "#/Python/perusteet/list_basics.py.md"
-      },
-      {
-        "title": "loops_and_conditions.py",
-        "href": "#/Python/perusteet/loops_and_conditions.py.md"
-      },
-      {
-        "title": "main.py",
-        "href": "#/Python/frameworks/FastApi/main.py.md"
-      },
-      {
-        "title": "mato.py",
-        "href": "#/Python/projects/mato.py.md"
-      },
-      {
-        "title": "number_examples.py",
-        "href": "#/Python/perusteet/number_examples.py.md"
-      },
-      {
-        "title": "real_squid_game.py",
-        "href": "#/Python/projects/real_squid_game.py.md"
-      },
-      {
-        "title": "string_methods.py",
-        "href": "#/Python/perusteet/string_methods.py.md"
-      },
-      {
-        "title": "test_main.py",
-        "href": "#/Python/frameworks/FastApi/test_main.py.md"
-      },
-      {
-        "title": "tictac_kaksinpeli.py",
-        "href": "#/Python/projects/tictac_kaksinpeli.py.md"
-      },
-      {
-        "title": "tictac_vs_kone.py",
-        "href": "#/Python/projects/tictac_vs_kone.py.md"
-      },
-      {
-        "title": "user.py",
-        "href": "#/Python/frameworks/FastApi/user.py.md"
-      },
-      {
-        "title": "user_input.py",
-        "href": "#/Python/perusteet/user_input.py.md"
       }
     ]
   },
@@ -1854,11 +1876,12 @@
     ]
   },
   {
-    "tag": "framework",
-    "count": 19,
-    "anchor": "#/tags?id=framework",
+    "tag": "react",
+    "count": 20,
+    "anchor": "#/tags?id=react",
     "cats": [
-      "JavaScript"
+      "JavaScript",
+      "Palvelimet"
     ],
     "pages": [
       {
@@ -1914,6 +1937,10 @@
         "href": "#/JavaScript/framework/React/MyComponent.js.md"
       },
       {
+        "title": "Nginx-verkkopalvelin",
+        "href": "#/Palvelimet/nginx-verkkopalvelin.md"
+      },
+      {
         "title": "ReducerEsimerkki.js",
         "href": "#/JavaScript/framework/React/ReducerEsimerkki.js.md"
       },
@@ -1940,9 +1967,9 @@
     ]
   },
   {
-    "tag": "react",
+    "tag": "framework",
     "count": 19,
-    "anchor": "#/tags?id=react",
+    "anchor": "#/tags?id=framework",
     "cats": [
       "JavaScript"
     ],
@@ -2514,6 +2541,44 @@
     ]
   },
   {
+    "tag": "palvelimet",
+    "count": 7,
+    "anchor": "#/tags?id=palvelimet",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      },
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
+      },
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
+      },
+      {
+        "title": "Nginx-verkkopalvelin",
+        "href": "#/Palvelimet/nginx-verkkopalvelin.md"
+      },
+      {
+        "title": "PowerShell ja Active Directory",
+        "href": "#/Palvelimet/powershell-ja-active-directory.md"
+      },
+      {
+        "title": "Ryhmäkäytännöt (GPO)",
+        "href": "#/Palvelimet/ryhmakaytannot-gpo.md"
+      },
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
     "tag": "socket",
     "count": 7,
     "anchor": "#/tags?id=socket",
@@ -2548,6 +2613,78 @@
       {
         "title": "socket_io",
         "href": "#/JavaScript/Socket/socket_io.md"
+      }
+    ]
+  },
+  {
+    "tag": "verkot",
+    "count": 7,
+    "anchor": "#/tags?id=verkot",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      },
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      },
+      {
+        "title": "IPv6-perusteet",
+        "href": "#/Verkot/ipv6-perusteet.md"
+      },
+      {
+        "title": "OSI- ja TCP/IP-malli",
+        "href": "#/Verkot/osi-ja-tcp-ip-malli.md"
+      },
+      {
+        "title": "VLAN ja reititys",
+        "href": "#/Verkot/vlan-ja-reititys.md"
+      },
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      },
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "ccna",
+    "count": 6,
+    "anchor": "#/tags?id=ccna",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      },
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      },
+      {
+        "title": "IPv6-perusteet",
+        "href": "#/Verkot/ipv6-perusteet.md"
+      },
+      {
+        "title": "OSI- ja TCP/IP-malli",
+        "href": "#/Verkot/osi-ja-tcp-ip-malli.md"
+      },
+      {
+        "title": "VLAN ja reititys",
+        "href": "#/Verkot/vlan-ja-reititys.md"
+      },
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
       }
     ]
   },
@@ -2620,6 +2757,36 @@
     ]
   },
   {
+    "tag": "tietoturva",
+    "count": 5,
+    "anchor": "#/tags?id=tietoturva",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      },
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
+      },
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      },
+      {
+        "title": "Tietoturvan peruskäsitteet ja riskienhallinta",
+        "href": "#/Tietoturva/tietoturvan-peruskasitteet.md"
+      },
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      }
+    ]
+  },
+  {
     "tag": "fysiikka",
     "count": 4,
     "anchor": "#/tags?id=fysiikka",
@@ -2642,6 +2809,55 @@
       {
         "title": "Voimat, työ ja energia",
         "href": "#/MFK%20kaavat/Fysiikka/voimat-ja-energia.md"
+      }
+    ]
+  },
+  {
+    "tag": "linux",
+    "count": 4,
+    "anchor": "#/tags?id=linux",
+    "cats": [
+      "Palvelimet",
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
+      },
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
+      },
+      {
+        "title": "Nginx-verkkopalvelin",
+        "href": "#/Palvelimet/nginx-verkkopalvelin.md"
+      },
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "active-directory",
+    "count": 3,
+    "anchor": "#/tags?id=active-directory",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "PowerShell ja Active Directory",
+        "href": "#/Palvelimet/powershell-ja-active-directory.md"
+      },
+      {
+        "title": "Ryhmäkäytännöt (GPO)",
+        "href": "#/Palvelimet/ryhmakaytannot-gpo.md"
+      },
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
       }
     ]
   },
@@ -2690,6 +2906,62 @@
     ]
   },
   {
+    "tag": "bash",
+    "count": 2,
+    "anchor": "#/tags?id=bash",
+    "cats": [
+      "Bash",
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Bash Cheat Sheet",
+        "href": "#/Bash/bash_cheat_sheet.md"
+      },
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
+      }
+    ]
+  },
+  {
+    "tag": "cisco",
+    "count": 2,
+    "anchor": "#/tags?id=cisco",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      },
+      {
+        "title": "VLAN ja reititys",
+        "href": "#/Verkot/vlan-ja-reititys.md"
+      }
+    ]
+  },
+  {
+    "tag": "docker",
+    "count": 2,
+    "anchor": "#/tags?id=docker",
+    "cats": [
+      "Docker_",
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      },
+      {
+        "title": "docker",
+        "href": "#/Docker_/docker.md"
+      }
+    ]
+  },
+  {
     "tag": "excel",
     "count": 2,
     "anchor": "#/tags?id=excel",
@@ -2704,6 +2976,25 @@
       {
         "title": "Excel-pikanäppäimet insinööreille",
         "href": "#/Excelit/excel_shortcuts.md"
+      }
+    ]
+  },
+  {
+    "tag": "helpdesk",
+    "count": 2,
+    "anchor": "#/tags?id=helpdesk",
+    "cats": [
+      "Palvelimet",
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "PowerShell ja Active Directory",
+        "href": "#/Palvelimet/powershell-ja-active-directory.md"
+      },
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
       }
     ]
   },
@@ -2744,6 +3035,25 @@
     ]
   },
   {
+    "tag": "powershell",
+    "count": 2,
+    "anchor": "#/tags?id=powershell",
+    "cats": [
+      "Palvelimet",
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "PowerShell ja Active Directory",
+        "href": "#/Palvelimet/powershell-ja-active-directory.md"
+      },
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
+      }
+    ]
+  },
+  {
     "tag": "sql",
     "count": 2,
     "anchor": "#/tags?id=sql",
@@ -2758,6 +3068,25 @@
       {
         "title": "komennot",
         "href": "#/SQL/komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "ssh",
+    "count": 2,
+    "anchor": "#/tags?id=ssh",
+    "cats": [
+      "Palvelimet",
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      },
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
       }
     ]
   },
@@ -2852,6 +3181,127 @@
     ]
   },
   {
+    "tag": "windows",
+    "count": 2,
+    "anchor": "#/tags?id=windows",
+    "cats": [
+      "Palvelimet",
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "PowerShell ja Active Directory",
+        "href": "#/Palvelimet/powershell-ja-active-directory.md"
+      },
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "windows-server",
+    "count": 2,
+    "anchor": "#/tags?id=windows-server",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Ryhmäkäytännöt (GPO)",
+        "href": "#/Palvelimet/ryhmakaytannot-gpo.md"
+      },
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
+    "tag": "ad",
+    "count": 1,
+    "anchor": "#/tags?id=ad",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
+    "tag": "aliverkotus",
+    "count": 1,
+    "anchor": "#/tags?id=aliverkotus",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      }
+    ]
+  },
+  {
+    "tag": "apt",
+    "count": 1,
+    "anchor": "#/tags?id=apt",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
+      }
+    ]
+  },
+  {
+    "tag": "arp",
+    "count": 1,
+    "anchor": "#/tags?id=arp",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
+    "tag": "auditointi",
+    "count": 1,
+    "anchor": "#/tags?id=auditointi",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvan peruskäsitteet ja riskienhallinta",
+        "href": "#/Tietoturva/tietoturvan-peruskasitteet.md"
+      }
+    ]
+  },
+  {
+    "tag": "autentikointi",
+    "count": 1,
+    "anchor": "#/tags?id=autentikointi",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
     "tag": "axios",
     "count": 1,
     "anchor": "#/tags?id=axios",
@@ -2866,20 +3316,6 @@
     ]
   },
   {
-    "tag": "bash",
-    "count": 1,
-    "anchor": "#/tags?id=bash",
-    "cats": [
-      "Bash"
-    ],
-    "pages": [
-      {
-        "title": "Bash Cheat Sheet",
-        "href": "#/Bash/bash_cheat_sheet.md"
-      }
-    ]
-  },
-  {
     "tag": "chart",
     "count": 1,
     "anchor": "#/tags?id=chart",
@@ -2890,6 +3326,34 @@
       {
         "title": "Gantt-kaavio-ohjeet",
         "href": "#/Excelit/gantt_chart_instructions.md"
+      }
+    ]
+  },
+  {
+    "tag": "chmod",
+    "count": 1,
+    "anchor": "#/tags?id=chmod",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
+      }
+    ]
+  },
+  {
+    "tag": "cia",
+    "count": 1,
+    "anchor": "#/tags?id=cia",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvan peruskäsitteet ja riskienhallinta",
+        "href": "#/Tietoturva/tietoturvan-peruskasitteet.md"
       }
     ]
   },
@@ -2922,6 +3386,20 @@
     ]
   },
   {
+    "tag": "dhcp",
+    "count": 1,
+    "anchor": "#/tags?id=dhcp",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
     "tag": "differentiaaliyhtalot",
     "count": 1,
     "anchor": "#/tags?id=differentiaaliyhtalot",
@@ -2936,16 +3414,44 @@
     ]
   },
   {
-    "tag": "docker",
+    "tag": "dns",
     "count": 1,
-    "anchor": "#/tags?id=docker",
+    "anchor": "#/tags?id=dns",
     "cats": [
-      "Docker_"
+      "Verkot"
     ],
     "pages": [
       {
-        "title": "docker",
-        "href": "#/Docker_/docker.md"
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
+    "tag": "docker-compose",
+    "count": 1,
+    "anchor": "#/tags?id=docker-compose",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      }
+    ]
+  },
+  {
+    "tag": "dos",
+    "count": 1,
+    "anchor": "#/tags?id=dos",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
       }
     ]
   },
@@ -3006,6 +3512,62 @@
     ]
   },
   {
+    "tag": "gdpr",
+    "count": 1,
+    "anchor": "#/tags?id=gdpr",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvan peruskäsitteet ja riskienhallinta",
+        "href": "#/Tietoturva/tietoturvan-peruskasitteet.md"
+      }
+    ]
+  },
+  {
+    "tag": "gpo",
+    "count": 1,
+    "anchor": "#/tags?id=gpo",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Ryhmäkäytännöt (GPO)",
+        "href": "#/Palvelimet/ryhmakaytannot-gpo.md"
+      }
+    ]
+  },
+  {
+    "tag": "haittaohjelmat",
+    "count": 1,
+    "anchor": "#/tags?id=haittaohjelmat",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
+      }
+    ]
+  },
+  {
+    "tag": "hash",
+    "count": 1,
+    "anchor": "#/tags?id=hash",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
     "tag": "heittoliike",
     "count": 1,
     "anchor": "#/tags?id=heittoliike",
@@ -3048,6 +3610,34 @@
     ]
   },
   {
+    "tag": "ids",
+    "count": 1,
+    "anchor": "#/tags?id=ids",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "iis",
+    "count": 1,
+    "anchor": "#/tags?id=iis",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
     "tag": "instructions",
     "count": 1,
     "anchor": "#/tags?id=instructions",
@@ -3086,6 +3676,76 @@
       {
         "title": "socket_io",
         "href": "#/JavaScript/Socket/socket_io.md"
+      }
+    ]
+  },
+  {
+    "tag": "ios",
+    "count": 1,
+    "anchor": "#/tags?id=ios",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "ips",
+    "count": 1,
+    "anchor": "#/tags?id=ips",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "ipsec",
+    "count": 1,
+    "anchor": "#/tags?id=ipsec",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "ipv4",
+    "count": 1,
+    "anchor": "#/tags?id=ipv4",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      }
+    ]
+  },
+  {
+    "tag": "ipv6",
+    "count": 1,
+    "anchor": "#/tags?id=ipv6",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "IPv6-perusteet",
+        "href": "#/Verkot/ipv6-perusteet.md"
       }
     ]
   },
@@ -3142,6 +3802,20 @@
       {
         "title": "Todennäköisyys ja kombinatoriikka",
         "href": "#/MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "kayttajat",
+    "count": 1,
+    "anchor": "#/tags?id=kayttajat",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
       }
     ]
   },
@@ -3216,6 +3890,20 @@
     ]
   },
   {
+    "tag": "kytkin",
+    "count": 1,
+    "anchor": "#/tags?id=kytkin",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      }
+    ]
+  },
+  {
     "tag": "lampo",
     "count": 1,
     "anchor": "#/tags?id=lampo",
@@ -3258,6 +3946,48 @@
     ]
   },
   {
+    "tag": "lokit",
+    "count": 1,
+    "anchor": "#/tags?id=lokit",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      }
+    ]
+  },
+  {
+    "tag": "mfa",
+    "count": 1,
+    "anchor": "#/tags?id=mfa",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
+    "tag": "mssql",
+    "count": 1,
+    "anchor": "#/tags?id=mssql",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      }
+    ]
+  },
+  {
     "tag": "multimedia",
     "count": 1,
     "anchor": "#/tags?id=multimedia",
@@ -3268,6 +3998,20 @@
       {
         "title": "HTML-multimediatagit",
         "href": "#/Html/Esimerkit/multimedia.md"
+      }
+    ]
+  },
+  {
+    "tag": "nat",
+    "count": 1,
+    "anchor": "#/tags?id=nat",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
       }
     ]
   },
@@ -3286,6 +4030,48 @@
     ]
   },
   {
+    "tag": "nginx",
+    "count": 1,
+    "anchor": "#/tags?id=nginx",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Nginx-verkkopalvelin",
+        "href": "#/Palvelimet/nginx-verkkopalvelin.md"
+      }
+    ]
+  },
+  {
+    "tag": "nmap",
+    "count": 1,
+    "anchor": "#/tags?id=nmap",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      }
+    ]
+  },
+  {
+    "tag": "ntfs",
+    "count": 1,
+    "anchor": "#/tags?id=ntfs",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
     "tag": "numpy",
     "count": 1,
     "anchor": "#/tags?id=numpy",
@@ -3296,6 +4082,48 @@
       {
         "title": "Tilastomatematiikka ja regressio",
         "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "oikeudet",
+    "count": 1,
+    "anchor": "#/tags?id=oikeudet",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: käyttäjät, ryhmät ja oikeudet",
+        "href": "#/Palvelimet/linux-kayttajat-ja-oikeudet.md"
+      }
+    ]
+  },
+  {
+    "tag": "osi",
+    "count": 1,
+    "anchor": "#/tags?id=osi",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "OSI- ja TCP/IP-malli",
+        "href": "#/Verkot/osi-ja-tcp-ip-malli.md"
+      }
+    ]
+  },
+  {
+    "tag": "palomuuri",
+    "count": 1,
+    "anchor": "#/tags?id=palomuuri",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
       }
     ]
   },
@@ -3314,6 +4142,76 @@
     ]
   },
   {
+    "tag": "phishing",
+    "count": 1,
+    "anchor": "#/tags?id=phishing",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
+      }
+    ]
+  },
+  {
+    "tag": "pki",
+    "count": 1,
+    "anchor": "#/tags?id=pki",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
+    "tag": "portit",
+    "count": 1,
+    "anchor": "#/tags?id=portit",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
+    "tag": "rbac",
+    "count": 1,
+    "anchor": "#/tags?id=rbac",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
+    "tag": "redis",
+    "count": 1,
+    "anchor": "#/tags?id=redis",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      }
+    ]
+  },
+  {
     "tag": "regressio",
     "count": 1,
     "anchor": "#/tags?id=regressio",
@@ -3324,6 +4222,90 @@
       {
         "title": "Tilastomatematiikka ja regressio",
         "href": "#/MFK%20kaavat/Matematiikka/tilastomatematiikka.md"
+      }
+    ]
+  },
+  {
+    "tag": "reititin",
+    "count": 1,
+    "anchor": "#/tags?id=reititin",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Cisco IOS -komennot",
+        "href": "#/Verkot/cisco-ios-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "reititys",
+    "count": 1,
+    "anchor": "#/tags?id=reititys",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "VLAN ja reititys",
+        "href": "#/Verkot/vlan-ja-reititys.md"
+      }
+    ]
+  },
+  {
+    "tag": "riskienhallinta",
+    "count": 1,
+    "anchor": "#/tags?id=riskienhallinta",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvan peruskäsitteet ja riskienhallinta",
+        "href": "#/Tietoturva/tietoturvan-peruskasitteet.md"
+      }
+    ]
+  },
+  {
+    "tag": "ryhmakaytanto",
+    "count": 1,
+    "anchor": "#/tags?id=ryhmakaytanto",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Ryhmäkäytännöt (GPO)",
+        "href": "#/Palvelimet/ryhmakaytannot-gpo.md"
+      }
+    ]
+  },
+  {
+    "tag": "salaus",
+    "count": 1,
+    "anchor": "#/tags?id=salaus",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Autentikointi, pääsynhallinta ja salaus",
+        "href": "#/Tietoturva/autentikointi-ja-paasynhallinta.md"
+      }
+    ]
+  },
+  {
+    "tag": "samba",
+    "count": 1,
+    "anchor": "#/tags?id=samba",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
       }
     ]
   },
@@ -3356,6 +4338,62 @@
     ]
   },
   {
+    "tag": "siem",
+    "count": 1,
+    "anchor": "#/tags?id=siem",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      }
+    ]
+  },
+  {
+    "tag": "sql-injektio",
+    "count": 1,
+    "anchor": "#/tags?id=sql-injektio",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
+      }
+    ]
+  },
+  {
+    "tag": "swarm",
+    "count": 1,
+    "anchor": "#/tags?id=swarm",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Docker Compose palvelimella",
+        "href": "#/Palvelimet/docker-compose-palvelimella.md"
+      }
+    ]
+  },
+  {
+    "tag": "systemctl",
+    "count": 1,
+    "anchor": "#/tags?id=systemctl",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
+      }
+    ]
+  },
+  {
     "tag": "table",
     "count": 1,
     "anchor": "#/tags?id=table",
@@ -3366,6 +4404,48 @@
       {
         "title": "table.html",
         "href": "#/Html/Layoutit/table/table.html.md"
+      }
+    ]
+  },
+  {
+    "tag": "tcp",
+    "count": 1,
+    "anchor": "#/tags?id=tcp",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
+    "tag": "tcp-ip",
+    "count": 1,
+    "anchor": "#/tags?id=tcp-ip",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "OSI- ja TCP/IP-malli",
+        "href": "#/Verkot/osi-ja-tcp-ip-malli.md"
+      }
+    ]
+  },
+  {
+    "tag": "tcpdump",
+    "count": 1,
+    "anchor": "#/tags?id=tcpdump",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
       }
     ]
   },
@@ -3398,6 +4478,48 @@
     ]
   },
   {
+    "tag": "tls",
+    "count": 1,
+    "anchor": "#/tags?id=tls",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "udp",
+    "count": 1,
+    "anchor": "#/tags?id=udp",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkkoprotokollat ja -palvelut",
+        "href": "#/Verkot/verkkoprotokollat-ja-palvelut.md"
+      }
+    ]
+  },
+  {
+    "tag": "ufw",
+    "count": 1,
+    "anchor": "#/tags?id=ufw",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Linux: paketit, palvelut ja verkko",
+        "href": "#/Palvelimet/linux-paketit-palvelut-ja-verkko.md"
+      }
+    ]
+  },
+  {
     "tag": "vektorit",
     "count": 1,
     "anchor": "#/tags?id=vektorit",
@@ -3408,6 +4530,132 @@
       {
         "title": "Vektorit ja liike",
         "href": "#/MFK%20kaavat/Fysiikka/vektorit-ja-liike.md"
+      }
+    ]
+  },
+  {
+    "tag": "vianetsinta",
+    "count": 1,
+    "anchor": "#/tags?id=vianetsinta",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "Verkon vianetsinnän komennot",
+        "href": "#/Verkot/vianetsinnan-komennot.md"
+      }
+    ]
+  },
+  {
+    "tag": "vlan",
+    "count": 1,
+    "anchor": "#/tags?id=vlan",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "VLAN ja reititys",
+        "href": "#/Verkot/vlan-ja-reititys.md"
+      }
+    ]
+  },
+  {
+    "tag": "vlsm",
+    "count": 1,
+    "anchor": "#/tags?id=vlsm",
+    "cats": [
+      "Verkot"
+    ],
+    "pages": [
+      {
+        "title": "IPv4 ja aliverkotus",
+        "href": "#/Verkot/ipv4-ja-aliverkotus.md"
+      }
+    ]
+  },
+  {
+    "tag": "vpn",
+    "count": 1,
+    "anchor": "#/tags?id=vpn",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "web",
+    "count": 1,
+    "anchor": "#/tags?id=web",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Nginx-verkkopalvelin",
+        "href": "#/Palvelimet/nginx-verkkopalvelin.md"
+      }
+    ]
+  },
+  {
+    "tag": "wireshark",
+    "count": 1,
+    "anchor": "#/tags?id=wireshark",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Tietoturvatyökalut ja lokit",
+        "href": "#/Tietoturva/tietoturvatyokalut-ja-lokit.md"
+      }
+    ]
+  },
+  {
+    "tag": "wlan",
+    "count": 1,
+    "anchor": "#/tags?id=wlan",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Palomuurit, IDS/IPS ja VPN",
+        "href": "#/Tietoturva/palomuurit-ids-ips-ja-vpn.md"
+      }
+    ]
+  },
+  {
+    "tag": "wsus",
+    "count": 1,
+    "anchor": "#/tags?id=wsus",
+    "cats": [
+      "Palvelimet"
+    ],
+    "pages": [
+      {
+        "title": "Windows Server ja Active Directory",
+        "href": "#/Palvelimet/windows-server-ja-active-directory.md"
+      }
+    ]
+  },
+  {
+    "tag": "xss",
+    "count": 1,
+    "anchor": "#/tags?id=xss",
+    "cats": [
+      "Tietoturva"
+    ],
+    "pages": [
+      {
+        "title": "Hyökkäykset ja haittaohjelmat",
+        "href": "#/Tietoturva/hyokkaykset-ja-haittaohjelmat.md"
       }
     ]
   }
