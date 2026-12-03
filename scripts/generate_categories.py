@@ -52,7 +52,7 @@ DISPLAY = TOP_LEVEL
 # Visuaalinen ryhmittely etusivun kategoriakortteja varten. Kansiorakenne
 # (ja siis kaikki URL:t/linkit) pysyy TÄYSIN ennallaan - tämä vaikuttaa
 # vain siihen missä ryhmässä kortti näytetään etusivulla.
-GROUP_ORDER = ["Kielet", "Työkalut & kaavat", "Muu"]
+GROUP_ORDER = ["Kielet", "Työkalut & kaavat", "Infra & tietoturva", "Muu"]
 GROUP_OF = {
     "Bash": "Kielet",
     "Python": "Kielet",
@@ -63,6 +63,9 @@ GROUP_OF = {
     "MFK kaavat": "Kielet",
     "Docker_": "Työkalut & kaavat",
     "Excelit": "Työkalut & kaavat",
+    "Verkot": "Infra & tietoturva",
+    "Palvelimet": "Infra & tietoturva",
+    "Tietoturva": "Infra & tietoturva",
     "Vinkit": "Muu",
 }
 

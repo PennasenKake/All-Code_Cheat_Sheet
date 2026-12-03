@@ -21,6 +21,9 @@ TOP_LEVEL = {
     "Python":     ("Python",      "Py", "#3b82f6"),
     "SQL":        ("SQL",         "Db", "#a855f7"),
     "Vinkit":     ("Vinkit",      "Vi", "#ec4899"),
+    "Verkot":     ("Verkot",      "IP", "#14b8a6"),
+    "Palvelimet": ("Palvelimet",  "Sv", "#64748b"),
+    "Tietoturva": ("Tietoturva",  "Ts", "#ef4444"),
 }
 
 # alikansion nimi (mikä tahansa syvyys) -> näyttönimi

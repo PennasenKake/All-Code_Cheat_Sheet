@@ -2,6 +2,16 @@
 
 Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan automaattisesti komennolla `python3 scripts/add_tags.py` ja tama sivu komennolla `python3 scripts/generate_tags_page.py`.
 
+## active-directory
+
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
+## ad
+
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
 ## ai-ml
 
 - [$0 AI Architecture Stack 2026 (versio 2)](Vinkit/AI-ML/0-ai-arkkitehtuuripino-2026.md)
@@ -24,6 +34,26 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [index.html](Html/projektit/Ajastin/index.html.md)
 - [main.js](Html/projektit/Ajastin/main.js.md)
 - [style.css](Html/projektit/Ajastin/style.css.md)
+
+## aliverkotus
+
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+
+## apt
+
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+
+## arp
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
+## auditointi
+
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+
+## autentikointi
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
 
 ## axios
 
@@ -60,10 +90,33 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## bash
 
 - [Bash Cheat Sheet](Bash/bash_cheat_sheet.md)
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+
+## ccna
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+- [IPv6-perusteet](Verkot/ipv6-perusteet.md)
+- [OSI- ja TCP/IP-malli](Verkot/osi-ja-tcp-ip-malli.md)
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
 
 ## chart
 
 - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
+
+## chmod
+
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+
+## cia
+
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+
+## cisco
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
 
 ## css
 
@@ -115,13 +168,30 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [VS Code -laajennukset kehittäjille](Vinkit/DevOps/vs-code-laajennukset-kehittajille.md)
 - [cat ja nano — Linux-komentojen cheat sheet](Vinkit/DevOps/cat-ja-nano-linux-komentojen-cheat-sheet.md)
 
+## dhcp
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
 ## differentiaaliyhtalot
 
 - [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
 
+## dns
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
 ## docker
 
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
 - [docker](Docker_/docker.md)
+
+## docker-compose
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+
+## dos
+
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
 
 ## dynamiikka
 
@@ -233,9 +303,30 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
 
+## gdpr
+
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+
+## gpo
+
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+
+## haittaohjelmat
+
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+
+## hash
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+
 ## heittoliike
 
 - [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
+
+## helpdesk
+
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
 
 ## html
 
@@ -306,6 +397,14 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [IDEAT](IDEAT.md)
 
+## ids
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## iis
+
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
 ## instructions
 
 - [Gantt-kaavio-ohjeet](Excelit/gantt_chart_instructions.md)
@@ -317,6 +416,26 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## io
 
 - [socket_io](JavaScript/Socket/socket_io.md)
+
+## ios
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+
+## ips
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## ipsec
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## ipv4
+
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+
+## ipv6
+
+- [IPv6-perusteet](Verkot/ipv6-perusteet.md)
 
 ## jakaumat
 
@@ -435,6 +554,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
 
+## kayttajat
+
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+
 ## kemia
 
 - [Kemia](MFK%20kaavat/Kemia/kaavat.md)
@@ -455,6 +578,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [komennot](SQL/komennot.md)
 
+## kytkin
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+
 ## lampo
 
 - [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
@@ -468,6 +595,13 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [layouts](Html/Layoutit/layouts.md)
 
+## linux
+
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
+
 ## logaritmi
 
 - [Eksponentti- ja logaritmifunktiot](MFK%20kaavat/Matematiikka/eksponentti-ja-logaritmi.md)
@@ -476,6 +610,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [loginForm.html](Html/projektit/loginform/loginForm.html.md)
 - [styles.css](Html/projektit/loginform/styles.css.md)
+
+## lokit
+
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
 
 ## matematiikka
 
@@ -486,6 +624,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
 - [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
+
+## mfa
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
 
 ## mfk-kaavat
 
@@ -502,21 +644,80 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
 - [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
 
+## mssql
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+
 ## multimedia
 
 - [HTML-multimediatagit](Html/Esimerkit/multimedia.md)
+
+## nat
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
 
 ## newton
 
 - [Voimat, työ ja energia](MFK%20kaavat/Fysiikka/voimat-ja-energia.md)
 
+## nginx
+
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
+
+## nmap
+
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
+
+## ntfs
+
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
 ## numpy
 
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
 
+## oikeudet
+
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+
+## osi
+
+- [OSI- ja TCP/IP-malli](Verkot/osi-ja-tcp-ip-malli.md)
+
+## palomuuri
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## palvelimet
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+- [Linux: käyttäjät, ryhmät ja oikeudet](Palvelimet/linux-kayttajat-ja-oikeudet.md)
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
 ## pandas
 
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
+## phishing
+
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+
+## pki
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+
+## portit
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
+## powershell
+
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
 
 ## projekti-ideat
 
@@ -565,8 +766,11 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 ## python
 
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
 - [Data Viz -huijauslappu (Matplotlib/Seaborn)](Vinkit/Python/dataviz-huijauslappu-matplotlib-seaborn.md)
 - [FastAPI Esimerkkisovellus](Python/frameworks/FastApi/README.md)
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
 - [Kasvontunnistus-AI Python-koodilla (OpenCV/Haar Cascade)](Vinkit/Python/kasvontunnistus-ai-opencv-haar-cascade.md)
 - [Mitä JSON on (Python-esimerkki)](Vinkit/Python/mita-json-on-python-esimerkki.md)
 - [NumPy-huijauslappu (taulukot, matematiikka, muokkaus)](Vinkit/Python/numpy-huijauslappu.md)
@@ -585,6 +789,8 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Scikit-Learn-huijauslappu (esikäsittely, koulutus/testijako)](Vinkit/Python/scikit-learn-huijauslappu-esikasittely-koulutus-testijako.md)
 - [Scikit-learn-huijauslappu: mallin luonti, arviointi, viritys](Vinkit/Python/scikit-learn-huijauslappu-malli-arviointi-viritys.md)
 - [Selenium ja Scrapy -huijauslappu](Vinkit/Python/selenium-ja-scrapy-huijauslappu.md)
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
 - [Web scraping -huijauslappu (HTML, BeautifulSoup, XPath)](Vinkit/Python/web-scraping-huijauslappu-html-beautifulsoup-xpath.md)
 - [async_await.py](Python/perusteet/async_await.py.md)
 - [barcode.py](Python/projects/barcode.py.md)
@@ -615,6 +821,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [user.py](Python/frameworks/FastApi/user.py.md)
 - [user_input.py](Python/perusteet/user_input.py.md)
 
+## rbac
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+
 ## react
 
 - [App.js](JavaScript/framework/React/App.js.md)
@@ -630,6 +840,7 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [MapElementsEsimerkki.js](JavaScript/framework/React/MapElementsEsimerkki.js.md)
 - [MemoEsimerkki.js](JavaScript/framework/React/MemoEsimerkki.js.md)
 - [MyComponent.js](JavaScript/framework/React/MyComponent.js.md)
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
 - [ReducerEsimerkki.js](JavaScript/framework/React/ReducerEsimerkki.js.md)
 - [RefEsimerkki.js](JavaScript/framework/React/RefEsimerkki.js.md)
 - [ShortCircuitEsimerkki.js](JavaScript/framework/React/ShortCircuitEsimerkki.js.md)
@@ -637,9 +848,37 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [TapahtumankuuntelijaEsimerkki.js](JavaScript/framework/React/TapahtumankuuntelijaEsimerkki.js.md)
 - [TilaEsimerkki.js](JavaScript/framework/React/TilaEsimerkki.js.md)
 
+## redis
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+
 ## regressio
 
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
+
+## reititin
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+
+## reititys
+
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
+
+## riskienhallinta
+
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+
+## ryhmakaytanto
+
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+
+## salaus
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+
+## samba
+
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
 
 ## scipy
 
@@ -648,6 +887,10 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## shortcuts
 
 - [Excel-pikanäppäimet insinööreille](Excelit/excel_shortcuts.md)
+
+## siem
+
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
 
 ## socket
 
@@ -664,18 +907,55 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [join](SQL/join.md)
 - [komennot](SQL/komennot.md)
 
+## sql-injektio
+
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+
+## ssh
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+
+## swarm
+
+- [Docker Compose palvelimella](Palvelimet/docker-compose-palvelimella.md)
+
 ## sympy
 
 - [Derivaatta ja integraali](MFK%20kaavat/Matematiikka/derivaatta-ja-integraali.md)
 - [Differentiaaliyhtälöt](MFK%20kaavat/Matematiikka/differentiaaliyhtalot.md)
 
+## systemctl
+
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+
 ## table
 
 - [table.html](Html/Layoutit/table/table.html.md)
 
+## tcp
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
+## tcp-ip
+
+- [OSI- ja TCP/IP-malli](Verkot/osi-ja-tcp-ip-malli.md)
+
+## tcpdump
+
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
+
 ## termodynamiikka
 
 - [Lämpöoppi](MFK%20kaavat/Fysiikka/lampo-oppi.md)
+
+## tietoturva
+
+- [Autentikointi, pääsynhallinta ja salaus](Tietoturva/autentikointi-ja-paasynhallinta.md)
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+- [Tietoturvan peruskäsitteet ja riskienhallinta](Tietoturva/tietoturvan-peruskasitteet.md)
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
 
 ## tietoturva-verkot
 
@@ -686,10 +966,22 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 
 - [Tilastomatematiikka ja regressio](MFK%20kaavat/Matematiikka/tilastomatematiikka.md)
 
+## tls
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
 ## todennakoisyys
 
 - [Satunnaismuuttujat ja jakaumat](MFK%20kaavat/Matematiikka/jakaumat.md)
 - [Todennäköisyys ja kombinatoriikka](MFK%20kaavat/Matematiikka/todennakoisyys-ja-kombinatoriikka.md)
+
+## udp
+
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+
+## ufw
+
+- [Linux: paketit, palvelut ja verkko](Palvelimet/linux-paketit-palvelut-ja-verkko.md)
 
 ## ura
 
@@ -713,6 +1005,20 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 ## vektorit
 
 - [Vektorit ja liike](MFK%20kaavat/Fysiikka/vektorit-ja-liike.md)
+
+## verkot
+
+- [Cisco IOS -komennot](Verkot/cisco-ios-komennot.md)
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+- [IPv6-perusteet](Verkot/ipv6-perusteet.md)
+- [OSI- ja TCP/IP-malli](Verkot/osi-ja-tcp-ip-malli.md)
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
+- [Verkkoprotokollat ja -palvelut](Verkot/verkkoprotokollat-ja-palvelut.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
+
+## vianetsinta
+
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
 
 ## vinkit
 
@@ -891,3 +1197,45 @@ Kaikki muistilaput ryhmiteltyna tunnisteiden mukaan. Tunnisteet generoidaan auto
 - [Yleisimmät verkkosivujen layout-rakenteet](Vinkit/Html-CSS/yleisimmat-verkkosivujen-layout-rakenteet.md)
 - [cat ja nano — Linux-komentojen cheat sheet](Vinkit/DevOps/cat-ja-nano-linux-komentojen-cheat-sheet.md)
 - [useMemo vs useCallback -vertailu](Vinkit/JavaScript-React/usememo-vs-usecallback.md)
+
+## vlan
+
+- [VLAN ja reititys](Verkot/vlan-ja-reititys.md)
+
+## vlsm
+
+- [IPv4 ja aliverkotus](Verkot/ipv4-ja-aliverkotus.md)
+
+## vpn
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## web
+
+- [Nginx-verkkopalvelin](Palvelimet/nginx-verkkopalvelin.md)
+
+## windows
+
+- [PowerShell ja Active Directory](Palvelimet/powershell-ja-active-directory.md)
+- [Verkon vianetsinnän komennot](Verkot/vianetsinnan-komennot.md)
+
+## windows-server
+
+- [Ryhmäkäytännöt (GPO)](Palvelimet/ryhmakaytannot-gpo.md)
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
+## wireshark
+
+- [Tietoturvatyökalut ja lokit](Tietoturva/tietoturvatyokalut-ja-lokit.md)
+
+## wlan
+
+- [Palomuurit, IDS/IPS ja VPN](Tietoturva/palomuurit-ids-ips-ja-vpn.md)
+
+## wsus
+
+- [Windows Server ja Active Directory](Palvelimet/windows-server-ja-active-directory.md)
+
+## xss
+
+- [Hyökkäykset ja haittaohjelmat](Tietoturva/hyokkaykset-ja-haittaohjelmat.md)
