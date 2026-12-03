@@ -6,6 +6,27 @@
 
 Satunnaismuuttuja `X` liittää satunnaisilmiön jokaiseen tulokseen luvun, esimerkiksi "viallisten määrä otoksessa". Jakauma kertoo, millä todennäköisyydellä `X` saa kunkin arvon.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `X` | satunnaismuuttuja (iso kirjain) | – |
+| `x, k` | satunnaismuuttujan yksittäinen arvo (pieni kirjain) | – |
+| `p(x) = P(X = x)` | todennäköisyysfunktio (diskreetti) | – |
+| `f(x)` | tiheysfunktio (jatkuva) | – |
+| `F(x) = P(X ≤ x)` | kertymäfunktio | – |
+| `E(X), μ` | odotusarvo | kuten X |
+| `Var(X), D²(X), σ²` | varianssi | X:n yksikkö² |
+| `D(X), σ` | keskihajonta | kuten X |
+| `X ∼ Bin(n, p)` | "X noudattaa binomijakaumaa parametrein n ja p" | – |
+| `n` | toistojen tai poimintojen lukumäärä | kpl |
+| `p` | onnistumisen todennäköisyys yhdessä kokeessa | – |
+| `N, K` | hypergeometrinen: alkioita yhteensä ja niistä "erikoisia" (esim. viallisia) | kpl |
+| `λ` | Poisson: tapahtumien keskimääräinen lukumäärä tarkasteluvälillä | kpl/väli |
+| `N(μ, σ)` | normaalijakauma odotusarvolla μ ja keskihajonnalla σ (osa lähteistä merkitsee N(μ, σ²)) | – |
+| `z` | standardoitu arvo: montako keskihajontaa x on odotusarvosta | – |
+| `Φ(z)` | standardinormaalijakauman N(0, 1) kertymäfunktio, katsotaan taulukosta | – |
+
 ## Diskreetti vs. jatkuva
 
 | | Diskreetti | Jatkuva |

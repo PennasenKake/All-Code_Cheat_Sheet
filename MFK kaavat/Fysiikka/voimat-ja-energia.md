@@ -6,6 +6,29 @@
 
 Dynamiikka selittää, **miksi** kappale liikkuu: voimat muuttavat liiketilaa. Energiaperiaatteella monet tehtävät ratkeavat ilman, että voimia tarvitsee tarkastella hetki hetkeltä.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `F, ΣF` | voima ja voimien (vektori)summa eli kokonaisvoima | N |
+| `m` | massa | kg |
+| `a` | kiihtyvyys | m/s² |
+| `g` | putoamiskiihtyvyys 9,81 | m/s² |
+| `G` | paino (painovoima) | N |
+| `N` | tukivoima (normaalivoima), kohtisuorassa pintaa vastaan | N |
+| `μ, μ₀` | liukukitkakerroin ja lepokitkakerroin | – |
+| `k` | jousivakio | N/m |
+| `x` | jousen venymä tai puristuma | m |
+| `γ` | gravitaatiovakio 6,674·10⁻¹¹ | N·m²/kg² |
+| `r` | kappaleiden keskipisteiden etäisyys | m |
+| `α` | kaltevuuskulma tai voiman ja siirtymän välinen kulma | ° |
+| `W` | työ | J |
+| `s, h` | siirtymä ja korkeus | m |
+| `E_k, E_p` | liike- ja potentiaalienergia | J |
+| `P` | teho | W |
+| `η` | hyötysuhde ("eeta") | – (%) |
+| `p, I` | liikemäärä ja impulssi | kg·m/s = N·s |
+
 ## Newtonin lait
 
 | Laki | Sisältö | Kaava |

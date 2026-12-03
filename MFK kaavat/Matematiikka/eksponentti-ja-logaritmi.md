@@ -6,6 +6,24 @@
 
 Eksponenttifunktio kuvaa tasaista prosentuaalista kasvua tai vähenemistä, esimerkiksi korkoa, radioaktiivista hajoamista tai latautumista. Logaritmi on sen käänteisfunktio: se kertoo, **mihin potenssiin** kantaluku pitää korottaa.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `a` | kantaluku (aˣ, logₐ x); a > 0 ja a ≠ 1 | – |
+| `x, r` | eksponentti / muuttuja | – |
+| `e ≈ 2,71828` | Neperin luku | – |
+| `lg, log` | 10-kantainen logaritmi | – |
+| `ln` | luonnollinen logaritmi (kantaluku e) | – |
+| `N(t), N₀` | määrä hetkellä t ja alkuarvo hetkellä t = 0 | esim. €, kpl |
+| `q` | kasvu- tai vähenemiskerroin per aikayksikkö | – |
+| `p` | muutos prosentteina per aikayksikkö | % |
+| `t` | aika (aikayksiköiden lukumäärä) | esim. vuosi |
+| `L` | taso desibeleinä | dB |
+| `P₁, P₂` | verrattavat tehot (vertailu- ja mitattu teho) | W |
+| `U₁, U₂` | verrattavat jännitteet | V |
+| `I, I₀` | äänen intensiteetti ja kuulokynnys 10⁻¹² W/m² | W/m² |
+
 ## Funktiot
 
 - **Potenssifunktio:** `f(x) = xʳ`, missä `r ∈ ℝ` ja `x > 0`

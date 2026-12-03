@@ -6,6 +6,22 @@
 
 Kombinatoriikalla lasketaan, **montako vaihtoehtoa** on. Todennäköisyys kertoo, kuinka suuri osa näistä vaihtoehdoista on **suotuisia**. Ehdollinen todennäköisyys päivittää arviota, kun saadaan lisätietoa.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `Ω, E` | perusjoukko: kaikki mahdolliset lopputulokset | – |
+| `A, B` | tapahtumia, eli perusjoukon osajoukkoja | – |
+| `n(A)` | joukon A alkioiden (suotuisten tapausten) lukumäärä | kpl |
+| `P(A)` | tapahtuman A todennäköisyys, 0 … 1 | – |
+| `Aᶜ, Ā` | A:n komplementti eli vastatapahtuma: "A ei tapahdu" | – |
+| `P(B \| A)` | B:n todennäköisyys, kun A on tapahtunut ("B ehdolla A") | – |
+| `n` | alkioiden kokonaismäärä, josta valitaan | kpl |
+| `k` | valittavien alkioiden määrä | kpl |
+| `n!` | n-kertoma: n · (n−1) · … · 1, ja 0! = 1 | – |
+| `C(n, k), (n yli k)` | kombinaatioiden määrä eli binomikerroin | – |
+| `A₁, …, Aₙ` | ositus: toisensa poissulkevat tapahtumat, jotka kattavat koko Ω:n | – |
+
 ## Joukko-opin merkinnät
 
 | Merkintä | Nimi | Merkitys | Esimerkki (A = {2,4,6}, B = {4,5,6}) |

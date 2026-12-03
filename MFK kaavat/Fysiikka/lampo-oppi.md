@@ -6,6 +6,29 @@
 
 Lämpöoppi käsittelee lämpötilaa, lämpömäärää ja niiden vaikutusta aineeseen. Insinöörityössä sitä tarvitaan esimerkiksi lämpölaajenemisen huomioimisessa rakenteissa, lämmitystehon mitoituksessa ja kaasusäiliöiden paineen laskemisessa.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `T, t` | lämpötila kelvineinä / celsiusasteina | K, °C |
+| `ΔT` | lämpötilan muutos (sama luku K:na ja °C:na) | K |
+| `l₀, Δl` | alkuperäinen pituus ja pituuden muutos | m |
+| `A, V` | pinta-ala ja tilavuus | m², m³ |
+| `α` | pituuden lämpötilakerroin | 1/K |
+| `β` | tilavuuden lämpötilakerroin | 1/K |
+| `σ` | lämpöjännitys (mekaaninen jännitys) | Pa |
+| `E` | kimmokerroin (Youngin moduuli) | Pa |
+| `Q` | lämpömäärä | J |
+| `c` | ominaislämpökapasiteetti | J/(kg·K) |
+| `m` | massa | kg |
+| `s, r` | sulamislämpö ja höyrystymislämpö | J/kg |
+| `P, η` | teho ja hyötysuhde | W, – |
+| `λ, d` | lämmönjohtavuus ja seinämän paksuus | W/(m·K), m |
+| `ε, σ_SB` | emissiivisyys (0…1) ja Stefan–Boltzmannin vakio 5,67·10⁻⁸ | –, W/(m²K⁴) |
+| `p` | paine | Pa |
+| `n` | ainemäärä | mol |
+| `R` | yleinen kaasuvakio 8,314 | J/(mol·K) |
+
 ## Lämpötila
 
 - **Terminen tasapaino:** kappaleet, jotka ovat lämpökosketuksessa, päätyvät samaan lämpötilaan
@@ -74,7 +97,7 @@ T₂ ≈ 20 °C + 40,7 °C ≈ 61 °C
 
 - **Johtuminen:** `P = λ·A·ΔT / d`, missä `λ` on lämmönjohtavuus ja `d` seinän paksuus
 - **Konvektio:** lämpö siirtyy virtaavan aineen mukana
-- **Säteily:** `P = ε·σ·A·T⁴`, missä `σ = 5,67·10⁻⁸ W/(m²K⁴)`
+- **Säteily:** `P = ε·σ_SB·A·T⁴`, missä `ε` on pinnan emissiivisyys (0…1) ja `σ_SB = 5,67·10⁻⁸ W/(m²K⁴)`
 
 ## Ideaalikaasu
 

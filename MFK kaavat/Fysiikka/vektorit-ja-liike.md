@@ -6,6 +6,24 @@
 
 Kinematiikka kuvaa liikettä: paikkaa, nopeutta ja kiihtyvyyttä. Koska nopeudella ja kiihtyvyydellä on suunta, ne ovat vektoreita. Vinossa heittoliikkeessä vektori jaetaan x- ja y-komponentteihin, ja kumpaakin suuntaa käsitellään erikseen.
 
+## Merkinnät
+
+| Symboli | Merkitys | Yksikkö |
+|---|---|---|
+| `ā, b̄, F̄` | vektori (viiva tai nuoli kirjaimen päällä) | – |
+| `\|ā\|` | vektorin pituus eli itseisarvo | kuten suure |
+| `ī, j̄` | x- ja y-akselin suuntaiset yksikkövektorit (pituus 1) | – |
+| `aₓ, aᵧ` | vektorin x- ja y-komponentti | kuten suure |
+| `θ` | kahden vektorin välinen kulma | ° tai rad |
+| `s, x, y` | siirtymä / paikka | m |
+| `t` | aika | s |
+| `v, v₀` | nopeus ja alkunopeus | m/s |
+| `a` | kiihtyvyys | m/s² |
+| `g` | putoamiskiihtyvyys 9,81 | m/s² |
+| `α` | heittokulma vaakatasosta | ° |
+| `h` | korkeus (lakikorkeus) | m |
+| `Δ` | muutos: Δv = v_loppu − v_alku | – |
+
 ## Skalaari vs. vektori
 
 | | Skalaari | Vektori |
@@ -32,9 +50,9 @@ Kinematiikka kuvaa liikettä: paikkaa, nopeutta ja kiihtyvyyttä. Koska nopeudel
 | Laskutoimitus | Kaava |
 |---|---|
 | Summa | `ā + b̄ = (aₓ + bₓ)ī + (aᵧ + bᵧ)j̄` |
-| Pituus | `|ā| = √(aₓ² + aᵧ²)` |
+| Pituus | `\|ā\| = √(aₓ² + aᵧ²)` |
 | Suuntakulma x-akselista | `tan α = aᵧ / aₓ` (tarkista neljännes!) |
-| Pistetulo | `ā · b̄ = aₓbₓ + aᵧbᵧ = |ā||b̄|cos θ` |
+| Pistetulo | `ā · b̄ = aₓbₓ + aᵧbᵧ = \|ā\|\|b̄\|cos θ` |
 
 ## Vektorin jakaminen komponentteihin
 
