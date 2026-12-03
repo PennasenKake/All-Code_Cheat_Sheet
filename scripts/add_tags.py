@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 SKIP_DIRS = {".git", ".github", "scripts", "_site", "site"}
-SKIP_FILES = {"tags.md", "_sidebar.md", "_coverpage.md", "_index.md"}
+SKIP_FILES = {"tags.md", "_sidebar.md", "_coverpage.md", "_index.md", "_404.md"}
 
 STOP_WORDS = {
     "readme", "notes", "esimerkit", "esimerkkeja", "esimerkkejä", "projects",

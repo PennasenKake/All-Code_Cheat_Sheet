@@ -56,7 +56,7 @@ def main():
         rel_parts = md_path.relative_to(ROOT).parts
         if any(part in SKIP_DIRS for part in rel_parts):
             continue
-        if md_path.name in ("tags.md", "_index.md"):
+        if md_path.name in ("tags.md", "_index.md", "_404.md"):
             continue
         tags, title = read_tags_and_title(md_path)
         rel = md_path.relative_to(ROOT).as_posix()

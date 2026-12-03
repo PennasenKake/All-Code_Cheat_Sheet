@@ -16,6 +16,9 @@
     })();
   </script>
   <title>All-Code Cheat Sheet</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
   <meta name="description" content="Koodin muistilappuja ja esimerkkejä usealle eri kielelle, suomeksi." />
   <link rel="canonical" href="https://pennasenkake.github.io/All-Code_Cheat_Sheet/" />
@@ -42,7 +45,7 @@
       --bg-elevated: #18181b;
       --text: #f4f4f5;
       --text-soft: #a1a1aa;
-      --text-faint: #71717a;
+      --text-faint: #8b8b95;
       --border: #27272a;
       --code-bg: #131316;
       --theme-color: var(--accent);
@@ -62,7 +65,7 @@
         --bg-elevated: #ffffff;
         --text: #18181b;
         --text-soft: #52525b;
-        --text-faint: #8a8a93;
+        --text-faint: #6b6b74;
         --border: #e4e4e7;
         --code-bg: #f6f6f8;
         --header-bg: rgba(255, 255, 255, 0.72);
@@ -74,7 +77,7 @@
       --bg-elevated: #ffffff;
       --text: #18181b;
       --text-soft: #52525b;
-      --text-faint: #8a8a93;
+      --text-faint: #6b6b74;
       --border: #e4e4e7;
       --code-bg: #f6f6f8;
       --header-bg: rgba(255, 255, 255, 0.72);
@@ -1173,9 +1176,164 @@
       line-height: 1.7;
     }
     .noscript-fallback a { color: var(--accent); }
+    /* --- Koodin värit: vue.css:n oletukset (#525252 tummalla pohjalla,
+       vaalealla useita alle 4,5:1 kontrasteja) korvattu teemakohtaisilla
+       väreillä, jotka täyttävät WCAG AA:n (vähintään 4,5:1). --- */
+    :root {
+      --code-text: #e4e4e7;
+      --tk-comment: #8e908c;
+      --tk-punct: #a1a1aa;
+      --tk-keyword: #e96900;
+      --tk-number: #f59e0b;
+      --tk-string: #818cf8;
+      --tk-tag: #60a5fa;
+      --tk-variable: #60a5fa;
+      --tk-url: #22d3ee;
+      --tk-property: #fbbf24;
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --code-text: #27272a;
+        --tk-comment: #5f6672;
+        --tk-punct: #52525b;
+        --tk-keyword: #b45309;
+        --tk-number: #9a3412;
+        --tk-string: #4f46e5;
+        --tk-tag: #1d4ed8;
+        --tk-variable: #1d4ed8;
+        --tk-url: #0e7490;
+        --tk-property: #92400e;
+      }
+    }
+    :root[data-theme="light"] {
+      --code-text: #27272a;
+      --tk-comment: #5f6672;
+      --tk-punct: #52525b;
+      --tk-keyword: #b45309;
+      --tk-number: #9a3412;
+      --tk-string: #4f46e5;
+      --tk-tag: #1d4ed8;
+      --tk-variable: #1d4ed8;
+      --tk-url: #0e7490;
+      --tk-property: #92400e;
+    }
+    .markdown-section pre > code, .featured-example pre code { color: var(--code-text); }
+    pre .token.comment, pre .token.prolog,
+    pre .token.doctype, pre .token.cdata { color: var(--tk-comment); }
+    pre .token.punctuation { color: var(--tk-punct); }
+    pre .token.keyword, pre .token.function { color: var(--tk-keyword); }
+    pre .token.boolean, pre .token.number,
+    pre .token.important { color: var(--tk-number); }
+    pre .token.string, pre .token.attr-value,
+    pre .token.control, pre .token.directive,
+    pre .token.unit, pre .token.selector { color: var(--tk-string); }
+    pre .token.tag, pre .token.attr-name { color: var(--tk-tag); }
+    pre .token.variable, pre .token.placeholder { color: var(--tk-variable); }
+    pre .token.atrule, pre .token.regex,
+    pre .token.statement, pre .token.url,
+    pre .token.entity { color: var(--tk-url); }
+    pre .token.property { color: var(--tk-property); }
+    .markdown-section pre > code:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Tagisivun aktiivinen kategorianappi: valkoinen teksti kategorian
+       värillä (esim. keltainen JavaScript) jäi alle 4,5:1 - nyt
+       tinted-tausta + normaali tekstiväri. */
+    .tag-cat-btn.is-active {
+      color: var(--text) !important;
+      background: color-mix(in srgb, var(--cat-color, var(--accent)) 22%, transparent) !important;
+      border-color: var(--cat-color, var(--accent)) !important;
+    }
+
+    /* "Siirry sisältöön" -linkki näppäimistön käyttäjille */
+    .skip-link {
+      position: fixed;
+      top: -60px;
+      left: 12px;
+      z-index: 400;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff !important;
+      font-weight: 600;
+      text-decoration: none !important;
+      transition: top 0.15s ease;
+    }
+    .skip-link:focus { top: 10px; }
+
+    /* Hakutulosten sivunimi (Sivu › Osio) */
+    .matching-post .result-page {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--tk-string);
+      margin-bottom: 2px;
+    }
+    /* Kategoriakortin badge: teksti vaalennetaan tummassa / tummennetaan
+       vaaleassa teemassa kategoriavärin pohjalta, jotta kontrasti >= 4,5:1. */
+    .category-card .badge { color: color-mix(in srgb, var(--badge-c) 62%, #ffffff); }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) .category-card .badge { color: color-mix(in srgb, var(--badge-c) 50%, #000000); }
+    }
+    :root[data-theme="light"] .category-card .badge { color: color-mix(in srgb, var(--badge-c) 50%, #000000); }
+    :root { --link: #818cf8; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --link: #4f46e5; } }
+    :root[data-theme="light"] { --link: #4f46e5; }
+    .markdown-section a:not(.anchor):not(.tag-chip) { color: var(--link); }
+    .markdown-section em { color: inherit; }
+    .markdown-section p > code, .markdown-section li > code, .markdown-section td > code {
+      color: var(--tk-keyword);
+    }
+    .featured-example .fx-copy { background: var(--accent-dark); }
+    .search .search-keyword,
+    .cover-search-results .search-keyword {
+      color: var(--tk-string);
+      font-weight: 600;
+    }
+    .search-indexing {
+      padding: 8px 10px;
+      font-size: 0.78rem;
+      color: var(--text-faint);
+    }
+
+    /* Footerin tekijärivi */
+    .site-footer .footer-author {
+      color: var(--text-soft);
+      font-size: 0.8rem;
+    }
+    .site-footer .footer-author a {
+      color: var(--text-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Mobiili: sivupalkin avausnappi yläpalkkiin (oli vasemmassa
+       alakulmassa sisällön päällä). */
+    #site-header .sidebar-toggle {
+      position: static !important;
+      flex-shrink: 0;
+      width: 36px !important;
+      height: 36px !important;
+      padding: 9px 8px !important;
+      margin-right: 10px;
+      border: 1px solid var(--border) !important;
+      border-radius: 8px !important;
+      background: var(--bg-elevated) !important;
+    }
+    #site-header .sidebar-toggle .sidebar-toggle-button span {
+      background-color: var(--text-soft);
+    }
+    #site-header .header-left {
+      display: flex;
+      align-items: center;
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="javascript:void(0)" id="skip-link">Siirry sisältöön</a>
   <header id="site-header">
     <a class="brand" href="#/">
       <span class="logo-badge">{ }</span>
@@ -1223,6 +1381,13 @@
     })();
   </script>
   <script>
+    // Tekijän linkit sivujen footeriin. Tyhjä arvo = linkkiä ei näytetä.
+    window.ACS_AUTHOR = {
+      portfolio: '',   // esim. 'https://aikamoisia.fi'
+      linkedin: '',    // esim. 'https://www.linkedin.com/in/...'
+    };
+  </script>
+  <script>
     window.$docsify = {
       name: 'All-Code Cheat Sheet',
       repo: 'PennasenKake/All-Code_Cheat_Sheet',
@@ -1232,9 +1397,10 @@
       subMaxLevel: 2,
       auto2top: true,
       homepage: 'README.md',
+      notFoundPage: '_404.md',
       loadNavbar: false,
       search: {
-        maxAge: 86400000,
+        maxAge: 604800000, // 7 vrk: hakuindeksi rakennetaan harvemmin uudelleen
         paths: 'auto',
         placeholder: 'Hae muistilapuista…',
         noData: 'Ei tuloksia.',
@@ -1251,6 +1417,117 @@
       },
       formatUpdated: '{MM}/{DD}/{YYYY}',
       plugins: [
+        function (hook) {
+          // Saavutettavuus: vieritettävät koodilohkot näppäimistöllä
+          // fokusoitaviksi (axe: scrollable-region-focusable).
+          hook.doneEach(function () {
+            // Vieritettävä elementti on <code> (vue.css: overflow auto), ei <pre>.
+            document.querySelectorAll('.markdown-section pre > code').forEach(function (code) {
+              code.setAttribute('tabindex', '0');
+              var lang = code.parentNode.getAttribute('data-lang');
+              code.setAttribute('aria-label', 'Koodiesimerkki' + (lang ? ' (' + lang + ')' : ''));
+            });
+          });
+          // "Siirry sisältöön": hash-reitityksen takia ei voi käyttää
+          // tavallista #main-ankkuria (Docsify tulkitsisi sen sivuksi).
+          // Mobiili: sivupalkin avausnappi siirretään yläpalkkiin (oli
+          // vasemmassa alakulmassa sisällön päällä). Docsifyn klikkikuuntelija
+          // on itse napissa, joten DOM-siirto säilyttää toiminnan.
+          hook.mounted(function () {
+            var mq = window.matchMedia('(max-width: 768px)');
+            var header = document.getElementById('site-header');
+            var toggle = document.querySelector('.sidebar-toggle');
+            if (!header || !toggle) return;
+            var home = toggle.parentNode;
+            var brand = header.querySelector('.brand');
+            var left = document.createElement('div');
+            left.className = 'header-left';
+            header.insertBefore(left, header.firstChild);
+            if (brand) left.appendChild(brand);
+            function place() {
+              if (mq.matches) left.insertBefore(toggle, left.firstChild);
+              else if (toggle.parentNode !== home) home.appendChild(toggle);
+            }
+            place();
+            if (mq.addEventListener) mq.addEventListener('change', place);
+          });
+          hook.mounted(function () {
+            var skip = document.getElementById('skip-link');
+            if (!skip) return;
+            skip.addEventListener('click', function () {
+              var main = document.querySelector('.markdown-section') || document.querySelector('section.cover');
+              if (!main) return;
+              main.setAttribute('tabindex', '-1');
+              main.focus();
+              main.scrollIntoView();
+            });
+          });
+        },
+        function (hook) {
+          // Hakutulosten siistiminen: Docsifyn haku näyttää katkelmissa
+          // raakaa Markdownia (tags-kommentit, [linkki](polku), **, `) ja
+          // sivun alkuosan otsikkona tiedostopolun. Tulokset siistitään ja
+          // jokaiseen lisätään sivun nimi muodossa "Sivu › Osio".
+          function pageTitles() {
+            var map = {};
+            document.querySelectorAll('.sidebar-nav a[href]').forEach(function (a) {
+              var key = decodeURIComponent(a.getAttribute('href').replace(/^#\/?/, '').split('?')[0]);
+              if (key) map[key] = a.textContent.trim();
+            });
+            return map;
+          }
+          function cleanText(html) {
+            return html
+              .replace(/^((?:\.\.\.)?)(?:(?!&lt;!--)[\s\S])*?--&gt;/, '$1')   // kommentin loppu katkelman alussa
+              .replace(/&lt;!--[\s\S]*?(--&gt;|$)/g, '')
+              .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s.,:;)]|$)/g, '$1$2')     // *kursiivi*
+              .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+              .replace(/!?\[([^\]]*)\]\([^)\s]*/g, '$1')        // katkelman katkaisema linkki
+              .replace(/\[(?=[^\]]*$)/g, '')                    // katkaistun linkin alku
+              .replace(/\*\*|__|`/g, '')
+              .replace(/(^|\s)#{1,6}\s/g, '$1')
+              .replace(/\|/g, ' ')
+              .replace(/\s{2,}/g, ' ');
+          }
+          function tidy(panel) {
+            var titles = null;
+            panel.querySelectorAll('.matching-post:not([data-clean])').forEach(function (post) {
+              post.setAttribute('data-clean', '1');
+              titles = titles || pageTitles();
+              var a = post.querySelector('a');
+              // Tunnisteet-sivu toistaa kaikkien sivujen nimet: piilotetaan
+              // haussa, jotta oikeat sisältösivut nousevat esiin.
+              if (a && /^#\/tags(\?|$)/.test(a.getAttribute('href') || '')) {
+                post.remove();
+                return;
+              }
+              var h2 = post.querySelector('h2');
+              var p = post.querySelector('p');
+              if (p) {
+                p.innerHTML = cleanText(p.innerHTML);
+                if (/^[.\s]*$/.test(p.textContent)) p.remove();   // pelkät "..."
+              }
+              if (!a || !h2) return;
+              var path = decodeURIComponent((a.getAttribute('href') || '').replace(/^#\/?/, '').split('?')[0]);
+              var pageName = titles[path] || titles[path + '.md'] || '';
+              var looksLikePath = /\//.test(h2.textContent) && !/\s/.test(h2.textContent.trim());
+              if (looksLikePath && pageName) h2.textContent = pageName;
+              if (pageName && h2.textContent.trim() !== pageName) {
+                var label = document.createElement('span');
+                label.className = 'result-page';
+                label.textContent = pageName;
+                h2.parentNode.insertBefore(label, h2);
+              }
+            });
+          }
+          hook.doneEach(function () {
+            var panel = document.querySelector('.sidebar .search .results-panel');
+            if (!panel || panel.dataset.tidyWired) return;
+            panel.dataset.tidyWired = '1';
+            new MutationObserver(function () { tidy(panel); })
+              .observe(panel, { childList: true, subtree: true });
+          });
+        },
         function (hook, vm) {
           // Välilehden otsikko: "<sivun H1> · All-Code Cheat Sheet".
           // Docsify otti otsikon sivupalkin aktiivisesta linkistä, jolloin
@@ -1387,9 +1664,9 @@
                     '<button type="button" class="preview-btn" data-example="' + escapeHtml(c.example) +
                       '" data-label="' + escapeHtml(c.example_title || c.display) +
                       '" title="Näytä esimerkki ' + escapeHtml(c.display) + '-kategoriasta">&#128065;</button>' +
-                    '<span class="badge" style="color:' + c.color + ';background:' + hexToRgba(c.color, 0.16) + '">' + c.badge + '</span>' +
+                    '<span class="badge" style="--badge-c:' + c.color + ';background:' + hexToRgba(c.color, 0.16) + '">' + c.badge + '</span>' +
                     '<span class="head"><span class="name">' + c.display + '</span>' +
-                    '<span class="count">' + c.count + ' tiedostoa</span></span>' +
+                    '<span class="count">' + c.count + (c.count === 1 ? ' sivu' : ' sivua') + '</span></span>' +
                     '<ul class="preview">' + preview + '</ul>' +
                     '</a>';
                 }).join('');
@@ -1433,6 +1710,14 @@
                     '<a href="#/tags">Tunnisteet</a>' +
                     '<a href="https://github.com/PennasenKake/All-Code_Cheat_Sheet" target="_blank" rel="noopener">GitHub</a>' +
                     '<a class="footer-top" href="javascript:void(0)">Takaisin alkuun ↑</a>' +
+                  '</span>' +
+                '</div>' +
+                '<div class="footer-row">' +
+                  '<span class="footer-author">Tehnyt <strong>Eero Korhonen</strong> · ' +
+                    '<a href="https://github.com/PennasenKake" target="_blank" rel="noopener">GitHub-profiili</a>' +
+                    (window.ACS_AUTHOR && window.ACS_AUTHOR.portfolio ? ' · <a href="' + window.ACS_AUTHOR.portfolio + '" target="_blank" rel="noopener">Portfolio</a>' : '') +
+                    (window.ACS_AUTHOR && window.ACS_AUTHOR.linkedin ? ' · <a href="' + window.ACS_AUTHOR.linkedin + '" target="_blank" rel="noopener">LinkedIn</a>' : '') +
+                    ' · Koodi MIT, omat tekstit CC BY 4.0' +
                   '</span>' +
                 '</div>' +
               '</footer>';
@@ -1844,7 +2129,86 @@
     };
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script>
+    // Hakuindeksin laiska rakentaminen. Docsifyn hakuplugin hakee
+    // oletuksena JOKAISEN sivupalkin sivun (300+ pyyntöä) heti
+    // ensimmäisellä sivulatauksella. Plugin käyttää globaalia
+    // Docsify.get-funktiota (Docsifyn oma sivujen lataus ei), joten sen
+    // pyynnöt pidätetään jonossa, kunnes käyttäjä aikoo hakea: fokus
+    // hakukenttään tai "/"-pikanäppäin. Valmis indeksi tallentuu
+    // localStorageen (maxAge), joten seuraavilla käynneillä hakuja ei tehdä.
+    (function () {
+      var D = window.Docsify;
+      if (!D || !D.get) return;
+      var origGet = D.get;
+      var unlocked = false;
+      var pending = {};      // url -> viivästetty pyyntö (sama url vain kerran)
+      var inFlight = 0;
+
+      function rerunSearch() {
+        var el = document.activeElement;
+        if (el && el.value && (el.id === 'cover-search' || el.closest && el.closest('.search'))) {
+          el.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        document.querySelectorAll('.search-indexing').forEach(function (n) { n.remove(); });
+      }
+
+      function start(entry) {
+        inFlight++;
+        var real = origGet(entry.url, entry.hasBar, entry.headers);
+        real.then(function (text, opt) {
+          entry.done = [text, opt];
+          entry.cbs.forEach(function (c) { c[0](text, opt); });
+          if (--inFlight === 0) setTimeout(rerunSearch, 50);
+        }, function (err) {
+          entry.cbs.forEach(function (c) { c[1] && c[1](err); });
+          if (--inFlight === 0) setTimeout(rerunSearch, 50);
+        });
+      }
+
+      function unlock() {
+        if (unlocked) return;
+        unlocked = true;
+        var keys = Object.keys(pending);
+        if (keys.length) {
+          var box = document.querySelector('#cover-search-results') || document.querySelector('.sidebar .search');
+          if (box && !box.querySelector('.search-indexing')) {
+            var note = document.createElement('div');
+            note.className = 'search-indexing';
+            note.textContent = 'Rakennetaan hakuindeksiä…';
+            box.appendChild(note);
+          }
+        }
+        keys.forEach(function (k) { start(pending[k]); });
+      }
+      window.acsUnlockSearch = unlock;
+
+      D.get = function (url, hasBar, headers) {
+        if (unlocked || !/\.md(\?|$)/.test(url)) return origGet(url, hasBar, headers);
+        var entry = pending[url];
+        if (!entry) {
+          entry = pending[url] = { url: url, hasBar: hasBar, headers: headers, cbs: [], done: null };
+        }
+        return {
+          then: function (ok, fail) {
+            if (entry.done) ok(entry.done[0], entry.done[1]);
+            else entry.cbs.push([ok, fail || function () {}]);
+          },
+          abort: function () {},
+        };
+      };
+
+      document.addEventListener('focusin', function (e) {
+        var t = e.target;
+        if (t && (t.id === 'cover-search' || (t.closest && t.closest('.search')))) unlock();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === '/') unlock();
+      });
+    })();
+  </script>
+  <!-- Docsifyn hakuplugin, muokattu: ääkköset säilyvät hakutuloksissa -->
+  <script src="scripts/web/docsify-search.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-sidebar-collapse/dist/docsify-sidebar-collapse.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
